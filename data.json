@@ -1,0 +1,3474 @@
+{
+    "cookies": [
+        {
+            "host": "www.virtualbox.org",
+            "name": "trac_session",
+            "expires": "2026-12-30 11:36:15",
+            "secure": true
+        },
+        {
+            "host": ".microsoft.com",
+            "name": "MC1",
+            "expires": "2027-10-01 11:54:10",
+            "secure": true
+        },
+        {
+            "host": "support.microsoft.com",
+            "name": "MSFPC",
+            "expires": "2027-10-01 11:54:11",
+            "secure": true
+        },
+        {
+            "host": "code.visualstudio.com",
+            "name": "MSFPC",
+            "expires": "2027-10-02 06:38:29",
+            "secure": true
+        },
+        {
+            "host": "visualstudio.microsoft.com",
+            "name": "MSFPC",
+            "expires": "2027-10-02 06:42:09",
+            "secure": true
+        },
+        {
+            "host": ".visualstudio.com",
+            "name": "VstsSession",
+            "expires": "2027-10-02 06:42:07",
+            "secure": true
+        },
+        {
+            "host": "code.visualstudio.com",
+            "name": "MicrosoftApplicationsTelemetryDeviceId",
+            "expires": "2027-10-02 06:42:44",
+            "secure": true
+        },
+        {
+            "host": ".youtube.com",
+            "name": "__Secure-BUCKET",
+            "expires": "2027-03-31 06:44:10",
+            "secure": true
+        },
+        {
+            "host": ".windhawk.net",
+            "name": "_ga",
+            "expires": "2027-11-06 07:20:52",
+            "secure": false
+        },
+        {
+            "host": ".windhawk.net",
+            "name": "_ga_L2RWX93F6W",
+            "expires": "2027-11-06 07:21:08",
+            "secure": false
+        },
+        {
+            "host": "unsplash.com",
+            "name": "_dd_s_v2",
+            "expires": "2027-10-02 07:29:49",
+            "secure": true
+        },
+        {
+            "host": ".unsplash.com",
+            "name": "_sp_id.0295",
+            "expires": "2027-11-06 07:29:47",
+            "secure": true
+        },
+        {
+            "host": "e-10457.adzerk.net",
+            "name": "azk",
+            "expires": "2027-10-02 07:29:48",
+            "secure": true
+        },
+        {
+            "host": "unsplash.com",
+            "name": "azk",
+            "expires": "2027-10-02 07:29:47",
+            "secure": true
+        },
+        {
+            "host": "e-10457.adzerk.net",
+            "name": "azk-ss",
+            "expires": "2027-10-02 07:29:48",
+            "secure": true
+        },
+        {
+            "host": "unsplash.com",
+            "name": "azk-ss",
+            "expires": "2027-10-02 07:29:47",
+            "secure": true
+        },
+        {
+            "host": "unsplash.com",
+            "name": "cl_sesh",
+            "expires": "2027-11-06 07:29:47",
+            "secure": true
+        },
+        {
+            "host": "unsplash.com",
+            "name": "require_cookie_consent",
+            "expires": "2027-10-02 07:29:47",
+            "secure": false
+        },
+        {
+            "host": "unsplash.com",
+            "name": "uuid",
+            "expires": "2027-11-06 07:29:47",
+            "secure": true
+        },
+        {
+            "host": ".pinterest.com",
+            "name": "_auth",
+            "expires": "2027-09-27 07:29:57",
+            "secure": true
+        },
+        {
+            "host": ".crwdcntrl.net",
+            "name": "_cc_dc",
+            "expires": "2027-06-29 07:06:01",
+            "secure": true
+        },
+        {
+            "host": ".pinterest.com",
+            "name": "_pinterest_sess",
+            "expires": "2027-09-27 07:29:57",
+            "secure": true
+        },
+        {
+            "host": ".alphacoders.com",
+            "name": "_pubcid",
+            "expires": "2027-06-29 07:30:26",
+            "secure": false
+        },
+        {
+            "host": "www.pinterest.com",
+            "name": "csrftoken",
+            "expires": "2027-10-02 07:29:57",
+            "secure": true
+        },
+        {
+            "host": ".bidswitch.net",
+            "name": "c",
+            "expires": "2027-10-02 07:30:28",
+            "secure": true
+        },
+        {
+            "host": ".sportradarserving.com",
+            "name": "c",
+            "expires": "2027-10-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".quantserve.com",
+            "name": "mc",
+            "expires": "2027-11-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".smartadserver.com",
+            "name": "pid",
+            "expires": "2026-12-31 07:30:30",
+            "secure": true
+        },
+        {
+            "host": ".bidswitch.net",
+            "name": "tuuid",
+            "expires": "2027-10-02 07:30:28",
+            "secure": true
+        },
+        {
+            "host": ".bidswitch.net",
+            "name": "tuuid_lu",
+            "expires": "2027-10-02 07:30:28",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidthetradedesk",
+            "expires": "2026-12-31 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidtriplelift",
+            "expires": "2026-12-31 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".gumgum.com",
+            "name": "vst",
+            "expires": "2027-10-02 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".sportradarserving.com",
+            "name": "zuuid",
+            "expires": "2027-10-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".sportradarserving.com",
+            "name": "zuuid_k",
+            "expires": "2027-10-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".sportradarserving.com",
+            "name": "zuuid_k_lu",
+            "expires": "2027-10-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".sportradarserving.com",
+            "name": "zuuid_lu",
+            "expires": "2027-10-01 07:30:29",
+            "secure": true
+        },
+        {
+            "host": ".rainmeter.net",
+            "name": "cf_clearance",
+            "expires": "2027-10-02 07:43:04",
+            "secure": true
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 07:44:31",
+            "secure": true
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "__gads",
+            "expires": "2027-10-27 07:44:31",
+            "secure": true
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 07:44:31",
+            "secure": true
+        },
+        {
+            "host": ".travelaudience.com",
+            "name": "_tracker",
+            "expires": "2027-11-02 07:44:32",
+            "secure": true
+        },
+        {
+            "host": ".bidr.io",
+            "name": "bitoIsSecure",
+            "expires": "2027-11-01 03:44:33",
+            "secure": true
+        },
+        {
+            "host": ".flashtalking.com",
+            "name": "flashtalkingad1",
+            "expires": "2027-11-01 17:44:33",
+            "secure": true
+        },
+        {
+            "host": ".simpli.fi",
+            "name": "suid",
+            "expires": "2027-10-03 07:44:33",
+            "secure": true
+        },
+        {
+            "host": ".teads.tv",
+            "name": "tt_viewer",
+            "expires": "2027-10-01 07:44:33",
+            "secure": true
+        },
+        {
+            "host": ".doubleclick.net",
+            "name": "APC",
+            "expires": "2027-03-31 07:44:33",
+            "secure": true
+        },
+        {
+            "host": ".creativecdn.com",
+            "name": "ts",
+            "expires": "2027-10-02 07:44:33",
+            "secure": true
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "FCCDCF",
+            "expires": "2027-10-27 07:44:43",
+            "secure": false
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "FCNEC",
+            "expires": "2027-10-02 07:44:43",
+            "secure": false
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "_ga",
+            "expires": "2027-11-06 07:44:41",
+            "secure": false
+        },
+        {
+            "host": ".adtdp.com",
+            "name": "dynid",
+            "expires": "2027-11-06 07:44:43",
+            "secure": true
+        },
+        {
+            "host": ".inmobi.com",
+            "name": "idsp_c",
+            "expires": "2026-12-31 07:44:43",
+            "secure": true
+        },
+        {
+            "host": ".adtdp.com",
+            "name": "uid",
+            "expires": "2027-11-06 07:44:43",
+            "secure": true
+        },
+        {
+            "host": ".criteo.com",
+            "name": "cto_bundle",
+            "expires": "2027-10-27 07:44:42",
+            "secure": true
+        },
+        {
+            "host": ".weather.codes",
+            "name": "FCCDCF",
+            "expires": "2027-10-27 07:47:12",
+            "secure": false
+        },
+        {
+            "host": ".weather.codes",
+            "name": "FCNEC",
+            "expires": "2027-10-02 07:47:13",
+            "secure": false
+        },
+        {
+            "host": ".weather.codes",
+            "name": "__eoi",
+            "expires": "2027-03-31 07:47:10",
+            "secure": true
+        },
+        {
+            "host": ".weather.codes",
+            "name": "__gads",
+            "expires": "2027-10-27 07:47:10",
+            "secure": true
+        },
+        {
+            "host": ".weather.codes",
+            "name": "__gpi",
+            "expires": "2027-10-27 07:47:10",
+            "secure": true
+        },
+        {
+            "host": ".weather.codes",
+            "name": "_ga",
+            "expires": "2027-11-06 07:47:10",
+            "secure": false
+        },
+        {
+            "host": ".weather.codes",
+            "name": "_ga_K8DHT14RCR",
+            "expires": "2027-11-06 07:47:11",
+            "secure": false
+        },
+        {
+            "host": ".srv.stackadapt.com",
+            "name": "sa-user-id",
+            "expires": "2027-10-02 07:47:13",
+            "secure": true
+        },
+        {
+            "host": "sync.srv.stackadapt.com",
+            "name": "sa-user-id",
+            "expires": "2027-10-02 07:47:13",
+            "secure": true
+        },
+        {
+            "host": ".visualskins.com",
+            "name": "_ga_ERP2RS2MEV",
+            "expires": "2027-11-06 07:53:17",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "FCCDCF",
+            "expires": "2027-10-27 07:54:48",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "FCNEC",
+            "expires": "2027-10-02 07:54:49",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 07:54:49",
+            "secure": true
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "__gads",
+            "expires": "2027-10-27 07:54:49",
+            "secure": true
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 07:54:49",
+            "secure": true
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "_cc_id",
+            "expires": "2027-06-29 07:54:50",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "_ga",
+            "expires": "2027-11-06 07:54:48",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "_ga_2787P3JL6J",
+            "expires": "2027-11-06 07:55:01",
+            "secure": false
+        },
+        {
+            "host": ".mylivewallpapers.com",
+            "name": "_pubcid",
+            "expires": "2027-06-29 07:54:50",
+            "secure": false
+        },
+        {
+            "host": ".media.net",
+            "name": "visitor-id",
+            "expires": "2027-10-02 07:54:59",
+            "secure": true
+        },
+        {
+            "host": ".adnxs.com",
+            "name": "XANDR_PANID",
+            "expires": "2026-12-31 07:54:51",
+            "secure": true
+        },
+        {
+            "host": ".criteo.com",
+            "name": "cto_bundle",
+            "expires": "2027-10-27 07:54:51",
+            "secure": true
+        },
+        {
+            "host": ".a-mo.net",
+            "name": "pamuid2",
+            "expires": "2027-10-02 07:54:52",
+            "secure": true
+        },
+        {
+            "host": ".prebid.a-mo.net",
+            "name": "psd_amuid2",
+            "expires": "2027-10-02 07:54:52",
+            "secure": true
+        },
+        {
+            "host": ".rubiconproject.com",
+            "name": "receive-cookie-deprecation",
+            "expires": "2026-12-31 07:54:58",
+            "secure": true
+        },
+        {
+            "host": ".smartadserver.com",
+            "name": "receive-cookie-deprecation",
+            "expires": "2027-03-31 07:54:52",
+            "secure": true
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "FCCDCF",
+            "expires": "2027-10-27 08:03:04",
+            "secure": false
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "FCNEC",
+            "expires": "2027-10-02 08:03:05",
+            "secure": false
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 08:03:03",
+            "secure": true
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "__gads",
+            "expires": "2027-10-27 08:03:03",
+            "secure": true
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 08:03:03",
+            "secure": true
+        },
+        {
+            "host": ".statcounter.com",
+            "name": "is_unique",
+            "expires": "2027-11-06 08:03:01",
+            "secure": true
+        },
+        {
+            "host": ".statcounter.com",
+            "name": "is_visitor_unique",
+            "expires": "2027-11-06 08:03:01",
+            "secure": true
+        },
+        {
+            "host": ".wallpapercave.com",
+            "name": "sc_is_visitor_unique",
+            "expires": "2027-11-06 08:03:00",
+            "secure": false
+        },
+        {
+            "host": ".pinterest.com",
+            "name": "_b",
+            "expires": "2027-11-06 08:03:53",
+            "secure": false
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "FCCDCF",
+            "expires": "2027-10-27 08:05:01",
+            "secure": false
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "FCNEC",
+            "expires": "2027-10-02 08:05:01",
+            "secure": false
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 08:05:02",
+            "secure": true
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "__gads",
+            "expires": "2027-10-27 08:05:02",
+            "secure": true
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 08:05:02",
+            "secure": true
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "_ga",
+            "expires": "2027-11-06 08:05:01",
+            "secure": false
+        },
+        {
+            "host": ".4kwallpapers.com",
+            "name": "_ga_TXM0B6HHQC",
+            "expires": "2027-11-06 08:05:03",
+            "secure": false
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidadnxs",
+            "expires": "2026-12-31 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidgumgum",
+            "expires": "2026-12-31 08:05:32",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidix",
+            "expires": "2026-12-31 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidoutbrain",
+            "expires": "2026-12-31 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidrubicon",
+            "expires": "2026-12-31 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidsmartadserver",
+            "expires": "2026-12-31 08:05:30",
+            "secure": true
+        },
+        {
+            "host": ".pbs.optidigital.com",
+            "name": "uidunruly",
+            "expires": "2026-12-31 08:05:33",
+            "secure": true
+        },
+        {
+            "host": ".mathtag.com",
+            "name": "uuid",
+            "expires": "2027-10-30 08:05:35",
+            "secure": true
+        },
+        {
+            "host": ".trustedstack.com",
+            "name": "visitor-id",
+            "expires": "2027-10-02 08:05:32",
+            "secure": true
+        },
+        {
+            "host": ".contextweb.com",
+            "name": "VP",
+            "expires": "2027-09-27 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".contextweb.com",
+            "name": "pb_rtb_ev_part",
+            "expires": "2027-10-02 08:05:31",
+            "secure": true
+        },
+        {
+            "host": ".adroll.com",
+            "name": "receive-cookie-deprecation",
+            "expires": "2027-11-01 08:05:32",
+            "secure": true
+        },
+        {
+            "host": ".d.adroll.com",
+            "name": "receive-cookie-deprecation",
+            "expires": "2027-11-01 08:05:32",
+            "secure": true
+        },
+        {
+            "host": ".pippio.com",
+            "name": "did",
+            "expires": "2027-10-02 08:05:36",
+            "secure": true
+        },
+        {
+            "host": ".pippio.com",
+            "name": "didts",
+            "expires": "2027-10-02 08:05:36",
+            "secure": true
+        },
+        {
+            "host": ".a-mo.net",
+            "name": "p_sv3_7",
+            "expires": "2026-10-03 08:05:36",
+            "secure": true
+        },
+        {
+            "host": ".a-mo.net",
+            "name": "pamuid2",
+            "expires": "2027-10-02 08:05:36",
+            "secure": true
+        },
+        {
+            "host": ".sync.a-mo.net",
+            "name": "psd_amuid2",
+            "expires": "2027-10-02 08:05:36",
+            "secure": true
+        },
+        {
+            "host": ".alphacoders.com",
+            "name": "_sharedid",
+            "expires": "2026-12-31 08:06:40",
+            "secure": false
+        },
+        {
+            "host": ".alphacoders.com",
+            "name": "_sharedid_cst",
+            "expires": "2026-12-31 08:06:40",
+            "secure": false
+        },
+        {
+            "host": "eu-rtbstack-cm.admixer.net",
+            "name": "am-uid",
+            "expires": "2026-12-31 08:06:41",
+            "secure": true
+        },
+        {
+            "host": ".adnxs.com",
+            "name": "XANDR_PANID",
+            "expires": "2026-12-31 08:06:36",
+            "secure": true
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstCfa5011443",
+            "expires": "2027-10-02 09:07:11",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstCla5011443",
+            "expires": "2027-10-02 09:07:15",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstCmu5011443",
+            "expires": "2027-10-02 09:07:11",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstCns5011443",
+            "expires": "2027-10-02 09:07:15",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstCnv5011443",
+            "expires": "2027-10-02 09:07:15",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstPn5011443",
+            "expires": "2027-10-02 09:07:15",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "HstPt5011443",
+            "expires": "2027-10-02 09:07:15",
+            "secure": false
+        },
+        {
+            "host": "navyrecentuproot.com",
+            "name": "SUID",
+            "expires": "2027-11-05 09:07:13",
+            "secure": true
+        },
+        {
+            "host": "navyrecentuproot.com",
+            "name": "UID",
+            "expires": "2027-11-05 09:07:12",
+            "secure": true
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 09:07:18",
+            "secure": true
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "__gads",
+            "expires": "2027-10-27 09:07:18",
+            "secure": true
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 09:07:18",
+            "secure": true
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "_ga",
+            "expires": "2027-11-06 09:07:18",
+            "secure": false
+        },
+        {
+            "host": ".ddose007.cc",
+            "name": "_ga",
+            "expires": "2027-11-06 09:07:15",
+            "secure": false
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "_gcl_au",
+            "expires": "2026-12-31 09:07:18",
+            "secure": false
+        },
+        {
+            "host": ".vk.com",
+            "name": "remixlang",
+            "expires": "2027-10-06 03:13:31",
+            "secure": true
+        },
+        {
+            "host": ".vk.com",
+            "name": "remixstlid",
+            "expires": "2027-10-02 09:07:16",
+            "secure": true
+        },
+        {
+            "host": ".doubleclick.net",
+            "name": "APC",
+            "expires": "2027-03-31 09:07:19",
+            "secure": true
+        },
+        {
+            "host": ".adnxs.com",
+            "name": "XANDR_PANID",
+            "expires": "2026-12-31 09:07:19",
+            "secure": true
+        },
+        {
+            "host": ".criteo.com",
+            "name": "cto_bundle",
+            "expires": "2027-10-27 09:07:18",
+            "secure": true
+        },
+        {
+            "host": ".ddose007.cc",
+            "name": "cf_clearance",
+            "expires": "2027-10-02 09:07:12",
+            "secure": true
+        },
+        {
+            "host": ".casalemedia.com",
+            "name": "CMPS",
+            "expires": "2026-12-31 09:07:22",
+            "secure": true
+        },
+        {
+            "host": ".carzonwheel.com",
+            "name": "_ga_RNDC5B0PSB",
+            "expires": "2027-11-06 09:07:23",
+            "secure": false
+        },
+        {
+            "host": ".rubiconproject.com",
+            "name": "audit_p",
+            "expires": "2027-10-02 09:07:23",
+            "secure": true
+        },
+        {
+            "host": ".rubiconproject.com",
+            "name": "khaos_p",
+            "expires": "2027-10-02 09:07:22",
+            "secure": true
+        },
+        {
+            "host": ".taboola.com",
+            "name": "t_pt_gid",
+            "expires": "2027-10-02 09:07:22",
+            "secure": true
+        },
+        {
+            "host": ".obsproject.com",
+            "name": "_ga",
+            "expires": "2027-11-06 09:08:42",
+            "secure": false
+        },
+        {
+            "host": "navyrecentuproot.com",
+            "name": "CHCK",
+            "expires": "2027-11-05 09:10:01",
+            "secure": true
+        },
+        {
+            "host": "navyrecentuproot.com",
+            "name": "DUID",
+            "expires": "2027-11-05 09:10:01",
+            "secure": true
+        },
+        {
+            "host": "navyrecentuproot.com",
+            "name": "PTS",
+            "expires": "2027-11-05 09:10:01",
+            "secure": true
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "UGVyc2lzdFN0b3JhZ2U",
+            "expires": "2027-11-05 08:10:01",
+            "secure": false
+        },
+        {
+            "host": "ddose007.cc",
+            "name": "__PPU_puid",
+            "expires": "2027-11-05 08:10:01",
+            "secure": false
+        },
+        {
+            "host": ".obsproject.com",
+            "name": "_ga_3C9PHRV452",
+            "expires": "2027-11-06 09:10:07",
+            "secure": false
+        },
+        {
+            "host": ".ddose007.cc",
+            "name": "_ga_PKGJLYPR3B",
+            "expires": "2027-11-06 09:10:06",
+            "secure": false
+        },
+        {
+            "host": ".github.com",
+            "name": "_octo",
+            "expires": "2027-10-02 09:46:48",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "OptanonAlertBoxClosed",
+            "expires": "2027-10-02 10:11:16",
+            "secure": false
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "session",
+            "expires": "2027-10-02 10:12:19",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "OptanonConsent",
+            "expires": "2027-10-02 10:43:58",
+            "secure": false
+        },
+        {
+            "host": ".mookie1.com",
+            "name": "id",
+            "expires": "2027-11-01 10:44:00",
+            "secure": true
+        },
+        {
+            "host": ".mookie1.com",
+            "name": "mdata",
+            "expires": "2027-11-01 10:44:00",
+            "secure": true
+        },
+        {
+            "host": ".mookie1.com",
+            "name": "ov",
+            "expires": "2027-11-01 10:44:00",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "cf_clearance",
+            "expires": "2027-10-02 10:43:58",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "__eoi",
+            "expires": "2027-03-31 10:17:39",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "__gads",
+            "expires": "2027-10-27 10:17:39",
+            "secure": true
+        },
+        {
+            "host": ".okcupid.com",
+            "name": "__gpi",
+            "expires": "2027-10-27 10:17:39",
+            "secure": true
+        },
+        {
+            "host": ".adnxs.com",
+            "name": "XANDR_PANID",
+            "expires": "2026-12-31 10:55:14",
+            "secure": true
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "__kla_id",
+            "expires": "2027-11-06 21:17:44",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_clck",
+            "expires": "2027-10-02 21:17:28",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_fbp",
+            "expires": "2026-12-31 21:17:43",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_ga",
+            "expires": "2027-11-06 21:17:34",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_gcl_au",
+            "expires": "2026-12-31 21:17:28",
+            "secure": false
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "_shopify_analytics",
+            "expires": "2027-10-02 21:17:24",
+            "secure": true
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "_shopify_essential",
+            "expires": "2027-10-02 21:17:24",
+            "secure": true
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "_shopify_marketing",
+            "expires": "2027-10-02 21:17:24",
+            "secure": true
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "cart",
+            "expires": "2027-01-01 22:17:35",
+            "secure": false
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "localization",
+            "expires": "2027-10-02 21:17:33",
+            "secure": false
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "po_visitor",
+            "expires": "2027-10-02 21:17:29",
+            "secure": false
+        },
+        {
+            "host": "cymatics.fm",
+            "name": "shopify_client_id",
+            "expires": "2027-10-02 21:17:27",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "datadome",
+            "expires": "2027-10-02 21:17:49",
+            "secure": true
+        },
+        {
+            "host": ".splice.com",
+            "name": "CookieScriptConsent",
+            "expires": "2027-10-02 21:19:35",
+            "secure": true
+        },
+        {
+            "host": "splice.com",
+            "name": "_dd_s",
+            "expires": "2027-10-02 21:19:48",
+            "secure": false
+        },
+        {
+            "host": ".splice.com",
+            "name": "ajs_anonymous_id",
+            "expires": "2027-10-02 21:19:48",
+            "secure": false
+        },
+        {
+            "host": ".splice.com",
+            "name": "cf_clearance",
+            "expires": "2027-10-02 21:19:33",
+            "secure": true
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_ga_P6T8M12135",
+            "expires": "2027-11-06 21:20:03",
+            "secure": false
+        },
+        {
+            "host": ".cymatics.fm",
+            "name": "_ga_T8RDQNMKKR",
+            "expires": "2027-11-06 21:20:02",
+            "secure": false
+        },
+        {
+            "host": ".chromewebstore.google.com",
+            "name": "_ga",
+            "expires": "2027-11-07 08:23:29",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "__kla_id",
+            "expires": "2027-11-07 09:22:38",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "__obref",
+            "expires": "2027-10-03 09:22:38",
+            "secure": true
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_clck",
+            "expires": "2027-10-03 09:22:38",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "_shopify_analytics",
+            "expires": "2027-10-03 09:22:36",
+            "secure": true
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "_shopify_essential",
+            "expires": "2027-10-03 09:22:36",
+            "secure": true
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "_shopify_marketing",
+            "expires": "2027-10-03 09:22:36",
+            "secure": true
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "agentID",
+            "expires": "2027-10-03 09:22:40",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "fw_se",
+            "expires": "2027-10-03 09:22:39",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "po_visitor",
+            "expires": "2027-10-03 09:22:39",
+            "secure": false
+        },
+        {
+            "host": ".roeye.com",
+            "name": "redragonshop.com_lantern",
+            "expires": "2027-04-03 09:22:43",
+            "secure": true
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "sib_cuid",
+            "expires": "2027-04-03 09:22:39",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_fbp",
+            "expires": "2027-01-01 09:22:54",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_ga",
+            "expires": "2027-11-07 09:22:54",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_gcl_au",
+            "expires": "2027-01-01 09:22:39",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "_pin_unauth",
+            "expires": "2027-10-03 09:22:53",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_rdt_uuid",
+            "expires": "2027-01-01 09:22:54",
+            "secure": true
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_uetvid",
+            "expires": "2027-10-28 09:22:55",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "cart",
+            "expires": "2027-01-02 10:22:56",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "fw_uid",
+            "expires": "2027-10-03 09:22:54",
+            "secure": false
+        },
+        {
+            "host": "redragonshop.com",
+            "name": "localization",
+            "expires": "2027-10-03 09:22:53",
+            "secure": false
+        },
+        {
+            "host": ".cpstest.org",
+            "name": "FCCDCF",
+            "expires": "2027-10-28 09:24:00",
+            "secure": false
+        },
+        {
+            "host": ".cpstest.org",
+            "name": "FCNEC",
+            "expires": "2027-10-03 09:24:00",
+            "secure": false
+        },
+        {
+            "host": ".cpstest.org",
+            "name": "__eoi",
+            "expires": "2027-04-01 09:23:49",
+            "secure": true
+        },
+        {
+            "host": ".cpstest.org",
+            "name": "__gads",
+            "expires": "2027-10-28 09:23:49",
+            "secure": true
+        },
+        {
+            "host": ".cpstest.org",
+            "name": "__gpi",
+            "expires": "2027-10-28 09:23:49",
+            "secure": true
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_ga_EMJW9V9WJ6",
+            "expires": "2027-11-07 09:23:42",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_ga_FN02T69424",
+            "expires": "2027-11-07 09:23:42",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_ga_GG8QKWF3CQ",
+            "expires": "2027-11-07 09:23:42",
+            "secure": false
+        },
+        {
+            "host": ".redragonshop.com",
+            "name": "_ga_LHN3WZE82H",
+            "expires": "2027-11-07 09:23:42",
+            "secure": false
+        },
+        {
+            "host": ".doubleclick.net",
+            "name": "APC",
+            "expires": "2027-04-01 09:23:55",
+            "secure": true
+        },
+        {
+            "host": ".yandex.ru",
+            "name": "pi",
+            "expires": "2027-11-07 09:23:52",
+            "secure": true
+        },
+        {
+            "host": ".yandex.ru",
+            "name": "yashr",
+            "expires": "2027-10-03 09:23:52",
+            "secure": true
+        },
+        {
+            "host": "www.googleadservices.com",
+            "name": "Conversion",
+            "expires": "2027-01-05 03:43:40",
+            "secure": true
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_ga",
+            "expires": "2027-11-11 03:44:06",
+            "secure": false
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_gcl_aw",
+            "expires": "2027-01-05 03:44:07",
+            "secure": false
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_gcl_dc",
+            "expires": "2027-01-05 03:44:07",
+            "secure": false
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_gcl_gs",
+            "expires": "2027-01-05 03:44:03",
+            "secure": false
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_ga_E4D4R98JS9",
+            "expires": "2027-11-11 04:28:40",
+            "secure": false
+        },
+        {
+            "host": ".www.firefox.com",
+            "name": "_ga_VBHL2FCS0Z",
+            "expires": "2027-11-11 04:28:40",
+            "secure": false
+        },
+        {
+            "host": "docs.docker.com",
+            "name": "_gd_svisitor",
+            "expires": "2027-11-11 04:49:55",
+            "secure": true
+        },
+        {
+            "host": "docs.docker.com",
+            "name": "_gd_visitor",
+            "expires": "2027-11-11 04:49:55",
+            "secure": true
+        },
+        {
+            "host": ".docker.com",
+            "name": "_lc2_fpi",
+            "expires": "2027-11-11 04:49:56",
+            "secure": false
+        },
+        {
+            "host": ".docker.com",
+            "name": "_marlin_aid",
+            "expires": "2027-10-07 04:49:54",
+            "secure": true
+        },
+        {
+            "host": "www.recaptcha.net",
+            "name": "_GRECAPTCHA",
+            "expires": "2027-04-05 05:18:01",
+            "secure": true
+        },
+        {
+            "host": ".hpe.demdex.net",
+            "name": "hpe",
+            "expires": "2027-04-05 05:20:00",
+            "secure": true
+        },
+        {
+            "host": ".leetcode.com",
+            "name": "__stripe_mid",
+            "expires": "2027-10-07 05:22:30",
+            "secure": true
+        },
+        {
+            "host": ".pw.live",
+            "name": "_scid",
+            "expires": "2027-11-06 05:23:04",
+            "secure": false
+        },
+        {
+            "host": ".pw.live",
+            "name": "_sctr",
+            "expires": "2027-11-06 05:23:05",
+            "secure": false
+        },
+        {
+            "host": ".youtube.com",
+            "name": "VISITOR_INFO1_LIVE",
+            "expires": "2027-04-05 05:23:03",
+            "secure": true
+        },
+        {
+            "host": ".youtube.com",
+            "name": "VISITOR_PRIVACY_METADATA",
+            "expires": "2027-04-05 05:23:03",
+            "secure": true
+        },
+        {
+            "host": "www.googleadservices.com",
+            "name": "Conversion",
+            "expires": "2027-01-05 18:09:34",
+            "secure": true
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "__obref",
+            "expires": "2027-10-07 18:09:39",
+            "secure": true
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_ce.s",
+            "expires": "2027-10-07 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_fbp",
+            "expires": "2027-01-05 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".filmora.wondershare.net",
+            "name": "_fwb",
+            "expires": "2027-11-11 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".openshot.org",
+            "name": "_ga",
+            "expires": "2027-11-11 18:09:47",
+            "secure": false
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_rdt_uuid",
+            "expires": "2027-01-05 18:09:39",
+            "secure": true
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_vis_opt_s",
+            "expires": "2027-01-15 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_vwo_ds",
+            "expires": "2027-01-05 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_vwo_uuid",
+            "expires": "2027-10-07 23:58:51",
+            "secure": false
+        },
+        {
+            "host": ".wondershare.net",
+            "name": "_vwo_uuid_v2",
+            "expires": "2027-10-08 18:09:39",
+            "secure": true
+        },
+        {
+            "host": "apps.microsoft.com",
+            "name": "ai_user",
+            "expires": "2027-10-07 18:09:52",
+            "secure": true
+        },
+        {
+            "host": "filmora.wondershare.net",
+            "name": "wcs_bt",
+            "expires": "2027-11-11 18:09:39",
+            "secure": false
+        },
+        {
+            "host": ".indubenkhakhrawala.com",
+            "name": "_ga",
+            "expires": "2027-11-12 07:24:48",
+            "secure": false
+        },
+        {
+            "host": ".indubenkhakhrawala.com",
+            "name": "_gcl_au",
+            "expires": "2027-01-06 07:24:40",
+            "secure": false
+        }
+    ],
+    "top_sites": [
+        {
+            "url": "https://www.youtube.com/",
+            "title": "(385) YouTube",
+            "rank": 0
+        },
+        {
+            "url": "https://new.codeshare.io/pika2227",
+            "title": "Jul 8, 11:14 AM - Codeshare",
+            "rank": 1
+        },
+        {
+            "url": "http://127.0.0.1:5000/",
+            "title": "Recon Spider \u2014 OSINT Dashboard",
+            "rank": 2
+        },
+        {
+            "url": "https://discord.com/",
+            "title": "Discord - Group Chat That\u2019s All Fun & Games",
+            "rank": 3
+        },
+        {
+            "url": "https://new.codeshare.io/ghost12345",
+            "title": "Oct 16, 10:10 AM - Codeshare",
+            "rank": 4
+        },
+        {
+            "url": "https://www.instagram.com/",
+            "title": "Instagram",
+            "rank": 5
+        },
+        {
+            "url": "https://wormhole.app/",
+            "title": "Wormhole - Simple, private file sharing",
+            "rank": 6
+        },
+        {
+            "url": "https://chat.deepseek.com/",
+            "title": "DeepSeek - Into the Unknown",
+            "rank": 7
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1QWuQjePkb8vf4Pc-1yRqJxPMgr9fuCxZ",
+            "title": "Delta _ Full Stack Web Development - Google Drive",
+            "rank": 8
+        },
+        {
+            "url": "https://web.whatsapp.com/",
+            "title": "(22) WhatsApp",
+            "rank": 9
+        }
+    ],
+    "history": [
+        {
+            "url": "http://127.0.0.1:5000/",
+            "title": "127.0.0.1",
+            "visits": 1366,
+            "last_visit": "2026-12-03 06:00:56"
+        },
+        {
+            "url": "http://10.220.221.201:5000/",
+            "title": "10.220.221.201",
+            "visits": 1109,
+            "last_visit": "2026-12-02 07:20:45"
+        },
+        {
+            "url": "http://192.168.1.11:5000/",
+            "title": "Demo Website - Client Portal",
+            "visits": 954,
+            "last_visit": "2026-12-01 16:38:52"
+        },
+        {
+            "url": "http://192.168.0.233:5000/",
+            "title": "192.168.0.233",
+            "visits": 673,
+            "last_visit": "2026-12-03 06:46:34"
+        },
+        {
+            "url": "https://www.youtube.com/",
+            "title": "(389) YouTube",
+            "visits": 571,
+            "last_visit": "2026-12-02 14:38:19"
+        },
+        {
+            "url": "http://127.0.0.1:5500/scans_history/infinitumboxing.online__20261019-162055/report.html",
+            "title": "Recon report \u2014 infinitumboxing.online",
+            "visits": 190,
+            "last_visit": "2026-10-19 10:58:24"
+        },
+        {
+            "url": "https://chat.deepseek.com/",
+            "title": "DeepSeek - Into the Unknown",
+            "visits": 93,
+            "last_visit": "2026-12-03 06:01:29"
+        },
+        {
+            "url": "https://www.deepseek.com/",
+            "title": "DeepSeek | Into the Unknown",
+            "visits": 71,
+            "last_visit": "2026-12-02 15:30:06"
+        },
+        {
+            "url": "https://www.deepseek.com/en/",
+            "title": "DeepSeek | Into the Unknown",
+            "visits": 70,
+            "last_visit": "2026-12-02 15:30:07"
+        },
+        {
+            "url": "http://192.168.1.9:5000/",
+            "title": "192.168.1.9",
+            "visits": 67,
+            "last_visit": "2026-12-02 16:00:30"
+        },
+        {
+            "url": "https://web.telegram.org/a/",
+            "title": "Telegram",
+            "visits": 63,
+            "last_visit": "2026-12-02 14:33:07"
+        },
+        {
+            "url": "https://discord.com/channels/1562122155980890247/1562122157499355236",
+            "title": "Discord | #screenshot | discord server",
+            "visits": 56,
+            "last_visit": "2026-12-02 05:56:42"
+        },
+        {
+            "url": "https://web.whatsapp.com/",
+            "title": "(22) WhatsApp",
+            "visits": 51,
+            "last_visit": "2026-12-03 05:25:15"
+        },
+        {
+            "url": "https://youtube.com/",
+            "title": "(346) YouTube",
+            "visits": 41,
+            "last_visit": "2026-12-01 17:10:37"
+        },
+        {
+            "url": "http://127.0.0.1:5500/index.html",
+            "title": "Demo App Dashboard",
+            "visits": 38,
+            "last_visit": "2026-12-01 08:59:28"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1O5tJ07ArMizEDXyfwVR0puaAoNSaPl-z",
+            "title": "07. HTML (Level 1) - Part B - Google Drive",
+            "visits": 31,
+            "last_visit": "2026-10-11 20:25:29"
+        },
+        {
+            "url": "https://discord.com/",
+            "title": "Discord - Group Chat That\u2019s All Fun & Games",
+            "visits": 31,
+            "last_visit": "2026-12-02 05:56:30"
+        },
+        {
+            "url": "https://web.telegram.org/",
+            "title": "Telegram",
+            "visits": 30,
+            "last_visit": "2026-12-02 14:33:04"
+        },
+        {
+            "url": "https://web.telegram.org/z/",
+            "title": "Telegram",
+            "visits": 30,
+            "last_visit": "2026-12-02 14:33:07"
+        },
+        {
+            "url": "https://discord.com/channels/@me",
+            "title": "\u2022 Discord | Friends",
+            "visits": 30,
+            "last_visit": "2026-12-02 05:56:33"
+        },
+        {
+            "url": "https://www.okcupid.com/discover",
+            "title": "Interested in You (1) | OkCupid",
+            "visits": 28,
+            "last_visit": "2026-10-02 10:55:20"
+        },
+        {
+            "url": "https://new.codeshare.io/pika2227",
+            "title": "Jul 8, 11:14 AM - Codeshare",
+            "visits": 26,
+            "last_visit": "2026-11-12 08:46:33"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DNKkqonMhFs/",
+            "title": "Instagram",
+            "visits": 24,
+            "last_visit": "2026-11-20 19:32:17"
+        },
+        {
+            "url": "http://127.0.0.1:5500/list.html",
+            "title": "Document",
+            "visits": 23,
+            "last_visit": "2026-10-11 03:58:16"
+        },
+        {
+            "url": "https://new.codeshare.io/ghost12345",
+            "title": "Nov 30, 5:03 PM - Codeshare",
+            "visits": 23,
+            "last_visit": "2026-12-01 16:56:49"
+        },
+        {
+            "url": "https://discord.com/channels/1577069212420145343/1577069212877463555",
+            "title": "\u2022 Discord | #general | contact",
+            "visits": 23,
+            "last_visit": "2026-12-02 05:56:38"
+        },
+        {
+            "url": "https://discord.com/channels/1562122155980890247/1577036162525171782",
+            "title": "\u2022 Discord | #notification | discord server",
+            "visits": 22,
+            "last_visit": "2026-12-01 04:41:35"
+        },
+        {
+            "url": "https://web.telegram.org/a/#6644839874",
+            "title": "Jal Patel",
+            "visits": 20,
+            "last_visit": "2026-11-20 18:28:26"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1if6MCeBCj8sxWwJIKhtgwU0GBuBW8uLx",
+            "title": "Learn Ethical Hacking From Scratch - Google Drive",
+            "visits": 20,
+            "last_visit": "2026-10-30 04:03:49"
+        },
+        {
+            "url": "https://web.telegram.org/a/#8012742467",
+            "title": "Gaurav Jethva",
+            "visits": 19,
+            "last_visit": "2026-10-17 11:05:30"
+        },
+        {
+            "url": "https://github.com/",
+            "title": "GitHub",
+            "visits": 19,
+            "last_visit": "2026-10-30 04:19:02"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1QWuQjePkb8vf4Pc-1yRqJxPMgr9fuCxZ",
+            "title": "Delta _ Full Stack Web Development - Google Drive",
+            "visits": 18,
+            "last_visit": "2026-10-11 19:13:48"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1QO44U-vPUnW3o_y09oYPLgaOACsYGLkr",
+            "title": "1. Introduction - Google Drive",
+            "visits": 17,
+            "last_visit": "2026-10-26 05:00:46"
+        },
+        {
+            "url": "https://web.telegram.org/a/#8900561752",
+            "title": "Social Worker Bot",
+            "visits": 16,
+            "last_visit": "2026-10-03 08:37:40"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1pLhJPwuTB8t_P9G9hYKxdO2oRLTO6nv9",
+            "title": "Day - 01 - Google Drive",
+            "visits": 16,
+            "last_visit": "2026-10-11 03:23:36"
+        },
+        {
+            "url": "https://mail.google.com/mail/u/0/#inbox",
+            "title": "Inbox (5,414) - laksh.d.agarwal@gmail.com - Gmail",
+            "visits": 16,
+            "last_visit": "2026-11-12 08:31:59"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-5592984976",
+            "title": "Gaurav, Jugal Chhabra and laksh",
+            "visits": 15,
+            "last_visit": "2026-10-18 16:07:43"
+        },
+        {
+            "url": "https://web.telegram.org/a/?account=2#8545975368",
+            "title": "SOSOsintX",
+            "visits": 15,
+            "last_visit": "2026-10-13 17:27:18"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001267844032",
+            "title": "Telegram",
+            "visits": 15,
+            "last_visit": "2026-10-23 10:29:14"
+        },
+        {
+            "url": "https://fastvideosave.net/",
+            "title": "Instagram Reels Downloader \u2014 Save Reels & Videos",
+            "visits": 15,
+            "last_visit": "2026-11-22 03:50:15"
+        },
+        {
+            "url": "http://127.0.0.1:5500/Chrome_Dashboard/index.html",
+            "title": "Chrome Data Dashboard",
+            "visits": 15,
+            "last_visit": "2026-12-03 08:25:12"
+        },
+        {
+            "url": "https://mail.google.com/mail/u/0/",
+            "title": "Inbox (5,414) - laksh.d.agarwal@gmail.com - Gmail",
+            "visits": 14,
+            "last_visit": "2026-11-12 08:31:57"
+        },
+        {
+            "url": "https://wormhole.app/",
+            "title": "Wormhole - Simple, private file sharing",
+            "visits": 14,
+            "last_visit": "2026-12-02 04:51:45"
+        },
+        {
+            "url": "https://discord.com/channels/1577183581418295326/1577183582365945922",
+            "title": "\u2022 Discord | #general | notification",
+            "visits": 14,
+            "last_visit": "2026-12-01 09:05:46"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001291046620",
+            "title": "FREE UDEMY COURSE",
+            "visits": 13,
+            "last_visit": "2026-10-23 09:09:29"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1002006399752",
+            "title": "Udemy World",
+            "visits": 12,
+            "last_visit": "2026-10-23 08:26:50"
+        },
+        {
+            "url": "https://vidssave.com/youtube-video-downloader-8hs",
+            "title": "Free YouTube Video Downloader - Download YouTube Videos HD",
+            "visits": 12,
+            "last_visit": "2026-11-22 03:33:01"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001610233192",
+            "title": "Udemy",
+            "visits": 12,
+            "last_visit": "2026-12-02 14:35:39"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1x5f-xgJjIrW_1iWIYnT_ocMLnaKWQR2b",
+            "title": "1. Blackhat Exclusive Course | ahm7tech.vercel.app | - Google Drive",
+            "visits": 12,
+            "last_visit": "2026-10-19 16:23:16"
+        },
+        {
+            "url": "https://github.com/VVcoder0718/Discord-download/settings/pages",
+            "title": "Pages",
+            "visits": 12,
+            "last_visit": "2026-10-25 09:55:26"
+        },
+        {
+            "url": "https://classroom.google.com/u/0/h/st",
+            "title": "Home - Classroom",
+            "visits": 12,
+            "last_visit": "2026-11-27 22:02:15"
+        },
+        {
+            "url": "https://classroom.google.com/u/0/c/ODU1NDY4MDQ5MTMx",
+            "title": "B.Tech-01 IMA CY0101 - Introduction to Malware Analysis \u2013 Classroom",
+            "visits": 12,
+            "last_visit": "2026-11-26 13:59:42"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DZNW3zFP4mr/",
+            "title": "Instagram",
+            "visits": 12,
+            "last_visit": "2026-11-12 09:30:28"
+        },
+        {
+            "url": "https://github.com/VVcoder0718?tab=repositories",
+            "title": "Your Repositories",
+            "visits": 11,
+            "last_visit": "2026-10-30 04:19:06"
+        },
+        {
+            "url": "https://classroom.google.com/u/1/h",
+            "title": "Home - Classroom",
+            "visits": 11,
+            "last_visit": "2026-11-27 22:02:13"
+        },
+        {
+            "url": "https://classroom.google.com/u/0/h",
+            "title": "Home - Classroom",
+            "visits": 11,
+            "last_visit": "2026-11-27 22:02:13"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DfSP03ToyWx/",
+            "title": "Instagram",
+            "visits": 11,
+            "last_visit": "2026-11-12 09:30:28"
+        },
+        {
+            "url": "https://web.telegram.org/a/#8923414132",
+            "title": "Social Worker Bot",
+            "visits": 10,
+            "last_visit": "2026-10-03 08:38:11"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1pku2ZnyPqwXvYayh_HFX7ZxBFVn7f0kl",
+            "title": "05. Prerequisites - Google Drive",
+            "visits": 10,
+            "last_visit": "2026-10-09 18:48:54"
+        },
+        {
+            "url": "https://meet.google.com/",
+            "title": "Google Meet",
+            "visits": 10,
+            "last_visit": "2026-12-02 07:16:24"
+        },
+        {
+            "url": "http://localhost:8000/",
+            "title": "CyberGhostHub | Educate \u00b7 Secure \u00b7 Empower",
+            "visits": 10,
+            "last_visit": "2026-10-16 20:39:27"
+        },
+        {
+            "url": "https://web.telegram.org/a/#0",
+            "title": "Udemy Courses",
+            "visits": 10,
+            "last_visit": "2026-11-01 15:29:50"
+        },
+        {
+            "url": "https://discord.com/download",
+            "title": "Download Discord to Talk, Play, and Hang Out",
+            "visits": 10,
+            "last_visit": "2026-10-25 10:11:01"
+        },
+        {
+            "url": "https://github.com/VVcoder0718/Discord-download",
+            "title": "VVcoder0718/Discord-download",
+            "visits": 10,
+            "last_visit": "2026-10-25 09:55:19"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DGlSmpFPQ6E/",
+            "title": "Instagram",
+            "visits": 10,
+            "last_visit": "2026-11-20 18:51:10"
+        },
+        {
+            "url": "https://developer.android.com/studio",
+            "title": "Download Android Studio & App Tools - Android Developers",
+            "visits": 9,
+            "last_visit": "2026-11-30 16:50:30"
+        },
+        {
+            "url": "https://hivedetect.ai/new",
+            "title": "Detect AI-Generated And Deepfake Content | Hive Detect",
+            "visits": 9,
+            "last_visit": "2026-10-17 11:11:03"
+        },
+        {
+            "url": "https://www.freeconvert.com/convert/video-to-mp3",
+            "title": "Video to MP3 Converter - FreeConvert.com",
+            "visits": 9,
+            "last_visit": "2026-11-12 09:10:33"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1JwkUjALbyy9yMtv56sZsrdr0xxpHLjmH",
+            "title": "Cybersecurity and Ethical Hacking in Hindi (\u0939\u093f\u0928\u094d\u0926\u0940) - Google Drive",
+            "visits": 9,
+            "last_visit": "2026-10-30 04:04:40"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001295137847",
+            "title": "AI and Machine Learning",
+            "visits": 9,
+            "last_visit": "2026-12-02 14:34:24"
+        },
+        {
+            "url": "https://fastvideosave.net/#google_vignette",
+            "title": "Instagram Reels Downloader \u2014 Save Reels & Videos",
+            "visits": 9,
+            "last_visit": "2026-11-22 03:50:13"
+        },
+        {
+            "url": "https://lordicon.com/icons/all#i:system-outline-2603-opacity;f:1",
+            "title": "Opacity - All - Lordicon",
+            "visits": 9,
+            "last_visit": "2026-11-01 13:58:18"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1tDinsCyV0CWysgxB3neZ1gGEzJpfiKpM",
+            "title": "06. HTML (Level 1) - Part A - Google Drive",
+            "visits": 8,
+            "last_visit": "2026-10-11 03:23:33"
+        },
+        {
+            "url": "http://127.0.0.1:5500/practice.html",
+            "title": "List of Fruits",
+            "visits": 8,
+            "last_visit": "2026-10-11 19:52:33"
+        },
+        {
+            "url": "https://www.arduino.cc/en/software/",
+            "title": "Software | Arduino",
+            "visits": 8,
+            "last_visit": "2026-10-26 11:56:40"
+        },
+        {
+            "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdirect%2Finbox%2F%3F__coig_login%3D1#",
+            "title": "Instagram",
+            "visits": 8,
+            "last_visit": "2026-12-01 12:02:33"
+        },
+        {
+            "url": "https://meet.google.com/home",
+            "title": "Google Meet",
+            "visits": 8,
+            "last_visit": "2026-12-02 07:16:24"
+        },
+        {
+            "url": "https://huggingface.co/spaces",
+            "title": "Spaces - Hugging Face",
+            "visits": 8,
+            "last_visit": "2026-10-16 18:44:56"
+        },
+        {
+            "url": "https://www.virustotal.com/gui/home/upload",
+            "title": "VirusTotal - Home",
+            "visits": 8,
+            "last_visit": "2026-10-25 09:38:28"
+        },
+        {
+            "url": "https://mega.nz/folder/6Jo2nKBT#VuVmexjJFQYF-xfGGBs60w",
+            "title": "MEGA",
+            "visits": 8,
+            "last_visit": "2026-10-19 15:17:37"
+        },
+        {
+            "url": "https://mega.nz/folder/3JI0gTxT#IYowhuKtq1DqqvZBGoKWCQ",
+            "title": "MEGA",
+            "visits": 8,
+            "last_visit": "2026-10-19 15:23:08"
+        },
+        {
+            "url": "http://discord.com/download",
+            "title": "Download Discord to Talk, Play, and Hang Out",
+            "visits": 8,
+            "last_visit": "2026-10-25 09:53:51"
+        },
+        {
+            "url": "https://github.com/VVcoder0718/Discord-download/settings",
+            "title": "General",
+            "visits": 8,
+            "last_visit": "2026-10-25 09:55:23"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001191829908",
+            "title": "Ishita Singh (original)\u2122",
+            "visits": 8,
+            "last_visit": "2026-12-02 14:34:08"
+        },
+        {
+            "url": "https://www.instagram.com/",
+            "title": "Instagram",
+            "visits": 8,
+            "last_visit": "2026-12-03 07:41:52"
+        },
+        {
+            "url": "https://web.telegram.org/a/#6780186678",
+            "title": "LeakCheckerBot",
+            "visits": 7,
+            "last_visit": "2026-10-02 09:15:14"
+        },
+        {
+            "url": "https://www.okcupid.com/profile-hub",
+            "title": "Interested in You (1) | OkCupid",
+            "visits": 7,
+            "last_visit": "2026-10-02 10:50:50"
+        },
+        {
+            "url": "https://www.youtube.com/@kaamwalibaat734",
+            "title": "(3013) Kaam Wali Baat - YouTube",
+            "visits": 7,
+            "last_visit": "2026-11-20 18:38:15"
+        },
+        {
+            "url": "https://www.pw.live/study-v2/study",
+            "title": "Study - Physics Wallah",
+            "visits": 7,
+            "last_visit": "2026-11-03 12:36:27"
+        },
+        {
+            "url": "https://leetcode.com/",
+            "title": "LeetCode - The World's Leading Programming Learning Platform",
+            "visits": 7,
+            "last_visit": "2026-10-20 11:56:41"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1wWb9zplf-5Wp3sK8BwFNNe95t-s0FL_S",
+            "title": "04. Introduction - Google Drive",
+            "visits": 7,
+            "last_visit": "2026-10-09 17:31:59"
+        },
+        {
+            "url": "http://127.0.0.1:5500/boilerplate.html",
+            "title": "Boilerplate Code",
+            "visits": 7,
+            "last_visit": "2026-10-09 19:20:45"
+        },
+        {
+            "url": "https://www.demmistotechnologies.com/",
+            "title": "Best Cyber Security Course in Ahmedabad | Demmisto Technologies",
+            "visits": 7,
+            "last_visit": "2026-11-21 01:29:36"
+        },
+        {
+            "url": "https://www.instagram.com/direct/inbox/",
+            "title": "(7) Instagram \u2022 Messages",
+            "visits": 7,
+            "last_visit": "2026-12-01 10:20:16"
+        },
+        {
+            "url": "https://huggingface.co/spaces?category=video-generation",
+            "title": "Spaces - Hugging Face",
+            "visits": 7,
+            "last_visit": "2026-10-16 18:44:59"
+        },
+        {
+            "url": "http://localhost:8000/static/reports/vajra_defronix.com_20261016_180217.html#ports",
+            "title": "VAJRA Report \u2014 defronix.com",
+            "visits": 7,
+            "last_visit": "2026-10-16 18:17:18"
+        },
+        {
+            "url": "https://mega.nz/folder/4QA1GBaB#9kXm7kx6c20VHzuv2QSvKA",
+            "title": "MEGA",
+            "visits": 7,
+            "last_visit": "2026-10-19 15:25:38"
+        },
+        {
+            "url": "https://www.openbugbounty.org/",
+            "title": "Free Bug Bounty Program and Coordinated Vulnerability Disclosure | Open Bug Bounty",
+            "visits": 7,
+            "last_visit": "2026-10-19 10:43:32"
+        },
+        {
+            "url": "https://discord.com/app",
+            "title": "Discord",
+            "visits": 7,
+            "last_visit": "2026-10-25 11:11:39"
+        },
+        {
+            "url": "https://classroom.google.com/u/0/c/ODU1NDY4MDQ5MTMx/m/ODc0NTQyNjU1Njk3/details",
+            "title": "Unit-1 - Classroom",
+            "visits": 7,
+            "last_visit": "2026-11-26 14:02:47"
+        },
+        {
+            "url": "https://web.telegram.org/a/#-1001733551074",
+            "title": "Agentic AI Coding: Claude, Gemini, Codex, OpenCode",
+            "visits": 7,
+            "last_visit": "2026-12-02 14:33:27"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1jGWqBOERCiedYUkfR5EhKhfzeSEKqwDu",
+            "title": "2. Setting up a Hacking Lab - Google Drive",
+            "visits": 7,
+            "last_visit": "2026-10-26 05:48:52"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1NVgNaqLZHuMTct1AV5YIywWMZQNtJLW_",
+            "title": "3. Linux Basics - Google Drive",
+            "visits": 7,
+            "last_visit": "2026-12-02 16:23:42"
+        },
+        {
+            "url": "https://www.youtube.com/results?search_query=aee+halo+garba+music+jethalal",
+            "title": "(3013) aee halo garba music jethalal - YouTube",
+            "visits": 7,
+            "last_visit": "2026-11-20 19:09:29"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1CgN7DE3pNRNh_4BA_zrrMLqWz6KquwuD",
+            "title": "The Data Scientist's Toolbox - Moad HANI - Google Drive",
+            "visits": 6,
+            "last_visit": "2026-10-02 09:18:15"
+        },
+        {
+            "url": "https://www.okcupid.com/who-likes-you",
+            "title": "Interested in You (1) | OkCupid",
+            "visits": 6,
+            "last_visit": "2026-10-02 10:50:14"
+        },
+        {
+            "url": "https://www.youtube.com/@kaamwalibaat734/videos",
+            "title": "(3013) Kaam Wali Baat - YouTube",
+            "visits": 6,
+            "last_visit": "2026-11-20 18:38:16"
+        },
+        {
+            "url": "https://docs.docker.com/desktop/setup/install/windows-install/?uuid=8A623A45-FA19-4CC6-BC1A-B9DEA450EBF3#system-requirements",
+            "title": "Install Docker Desktop on Windows | Docker Docs",
+            "visits": 6,
+            "last_visit": "2026-10-16 12:22:28"
+        },
+        {
+            "url": "https://www.pw.live/study-v2/study/my-batches",
+            "title": "Physics Wallah",
+            "visits": 6,
+            "last_visit": "2026-11-03 12:36:35"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1br6M7jECKZKoObCxiPjqBO55PlTECbW1",
+            "title": "Day - 02 - Google Drive",
+            "visits": 6,
+            "last_visit": "2026-10-11 20:25:32"
+        },
+        {
+            "url": "https://www.google.com/",
+            "title": "Google",
+            "visits": 6,
+            "last_visit": "2026-11-18 23:26:55"
+        },
+        {
+            "url": "http://127.0.0.1:5500/image.html",
+            "title": "Image",
+            "visits": 6,
+            "last_visit": "2026-10-11 19:41:21"
+        },
+        {
+            "url": "https://huggingface.co/",
+            "title": "Hugging Face \u2013 The AI community building the future.",
+            "visits": 6,
+            "last_visit": "2026-10-16 18:44:53"
+        },
+        {
+            "url": "https://web.telegram.org/a/#5337242160",
+            "title": "Telegram",
+            "visits": 6,
+            "last_visit": "2026-10-18 18:08:29"
+        },
+        {
+            "url": "https://mega.nz/folder/6Jo2nKBT#VuVmexjJFQYF-xfGGBs60w/folder/3ZRhmAbQ",
+            "title": "File folder on MEGA",
+            "visits": 6,
+            "last_visit": "2026-12-02 16:23:54"
+        },
+        {
+            "url": "https://www.openbugbounty.org/bugbounty-list/",
+            "title": "Bug Bounty Program List in 2021 | Open Bug Bounty",
+            "visits": 6,
+            "last_visit": "2026-10-19 10:44:13"
+        },
+        {
+            "url": "https://mega.nz/folder/6Jo2nKBT#VuVmexjJFQYF-xfGGBs60w/folder/GdITnQJY",
+            "title": "MEGA",
+            "visits": 6,
+            "last_visit": "2026-10-19 15:18:26"
+        },
+        {
+            "url": "https://mega.nz/fm/GdITnQJY",
+            "title": "MEGA",
+            "visits": 6,
+            "last_visit": "2026-10-19 15:17:20"
+        },
+        {
+            "url": "https://nsis.sourceforge.io/",
+            "title": "Just a moment...",
+            "visits": 6,
+            "last_visit": "2026-10-20 14:35:30"
+        },
+        {
+            "url": "https://chat.deepseek.com/a/chat/s/e03d9eda-b4d2-4624-9f4a-c9e38b79384d",
+            "title": "Image Python Polyglot - DeepSeek",
+            "visits": 6,
+            "last_visit": "2026-10-24 17:47:43"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1VBVckXqZFvz1IZnWlAkBPSW0cHYNuCcr",
+            "title": "4. Network Hacking - Google Drive",
+            "visits": 6,
+            "last_visit": "2026-10-30 04:03:53"
+        },
+        {
+            "url": "https://www.youtube.com/@lakshagarwal4541/videos",
+            "title": "Laksh Agarwal - YouTube",
+            "visits": 6,
+            "last_visit": "2026-11-13 11:57:59"
+        },
+        {
+            "url": "https://www.freeconvert.com/convert/video-to-mp3/download",
+            "title": "Online Converter - Convert Image, Video, Audio, & Document Files",
+            "visits": 6,
+            "last_visit": "2026-11-12 09:10:40"
+        },
+        {
+            "url": "https://www.youtube.com/@RWACBSE12th",
+            "title": "(2183) RWA CBSE 11th & 12th - YouTube",
+            "visits": 6,
+            "last_visit": "2026-11-01 14:48:19"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DTkBFOMgR5C/",
+            "title": "Instagram",
+            "visits": 6,
+            "last_visit": "2026-11-15 05:48:03"
+        },
+        {
+            "url": "https://www.instagram.com/reels/DavEjmWRMWz/",
+            "title": "Instagram",
+            "visits": 6,
+            "last_visit": "2026-11-15 16:25:08"
+        },
+        {
+            "url": "https://www.freeconvert.com/mp4-to-mp3",
+            "title": "MP4 to MP3 Converter - FreeConvert.com",
+            "visits": 6,
+            "last_visit": "2026-11-22 06:01:41"
+        },
+        {
+            "url": "https://www.freeconvert.com/mp4-to-mp3/download",
+            "title": "Online Converter - Convert Image, Video, Audio, & Document Files",
+            "visits": 6,
+            "last_visit": "2026-11-22 06:01:49"
+        },
+        {
+            "url": "https://www.spicymms.com/video/9556/naughty-punjabi-hubby-making-blog-while-fucking-wife/",
+            "title": "Naughty Punjabi Hubby Making Blog While Fucking Wife",
+            "visits": 6,
+            "last_visit": "2026-11-29 09:08:47"
+        },
+        {
+            "url": "https://discord.com/channels/1577042156697424013/1577042157288562841",
+            "title": "\u2022 Discord | #general | location",
+            "visits": 6,
+            "last_visit": "2026-12-01 04:59:32"
+        },
+        {
+            "url": "https://www.desitales2.com/videos/nri-girl-fucks-housemate-orgasms-on-dick-after-movie-night/",
+            "title": "Redirect",
+            "visits": 6,
+            "last_visit": "2026-12-02 13:33:22"
+        },
+        {
+            "url": "https://www.virtualbox.org/wiki/Downloads",
+            "title": "Downloads \u2013 Oracle VirtualBox",
+            "visits": 5,
+            "last_visit": "2026-10-26 05:18:16"
+        },
+        {
+            "url": "https://www.google.com/search?q=iron+man+wallpaper+4k+window&sca_esv=f2a7ccf26385c224&sxsrf=APpeQnszlv6_JriBx5dAcg80oc8eVCxDwA%3A1790928174308&ei=LmW_aqm4EvG9seMPw7672Ac&uact=5&oq=iron+man+wallpaper+4k+window&gs_lp=Egxnd3Mtd2l6LXNlcnAiHGlyb24gbWFuIHdhbGxwYXBlciA0ayB3aW5kb3cyBRAAGIAEMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgUQABjvBUiOFFCcCVieE3ABeACQAQCYAZQBoAHhAqoBAzEuMrgBA8gBAPgBAZgCA6AChALCAgoQABhHGNYEGLADwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgcQABiABBgNwgIIEAAYCBgeGA2YAwCIBgGQBg66BgYIARABGBmSBwMyLjGgB9IhsgcDMS4xuAf_AcIHBTAuMS4yyAcKgAgB&sclient=gws-wiz-serp",
+            "title": "iron man wallpaper 4k window - Google Search",
+            "visits": 5,
+            "last_visit": "2026-10-02 08:05:09"
+        },
+        {
+            "url": "https://www.youtube.com/@IJustReactAndReview",
+            "title": "I Just React And Review - YouTube",
+            "visits": 5,
+            "last_visit": "2026-10-02 18:38:48"
+        },
+        {
+            "url": "https://www.youtube.com/@kaamwalibaat734/streams",
+            "title": "Kaam Wali Baat - YouTube",
+            "visits": 5,
+            "last_visit": "2026-10-03 08:15:18"
+        },
+        {
+            "url": "https://www.youtube.com/@MukktaK/videos",
+            "title": "Mukkta K - YouTube",
+            "visits": 5,
+            "last_visit": "2026-10-03 08:22:55"
+        },
+        {
+            "url": "https://docs.docker.com/go/desktop-windows-requirements/?uuid=8A623A45-FA19-4CC6-BC1A-B9DEA450EBF3",
+            "title": "Install Docker Desktop on Windows | Docker Docs",
+            "visits": 5,
+            "last_visit": "2026-10-16 12:13:29"
+        },
+        {
+            "url": "https://www.pw.live/",
+            "title": "Physics wallah Live Courses for JEE, NEET & Class 6,7,8,9,10,11,12 | NCERT Solutions",
+            "visits": 5,
+            "last_visit": "2026-10-23 07:49:14"
+        },
+        {
+            "url": "https://drive.google.com/drive/folders/1xQkxdVc1h4qT7Wz7D9HgTPNoKZ4JigMl",
+            "title": "01. 02. Curriculum - Google Drive",
+            "visits": 5,
+            "last_visit": "2026-10-08 08:35:56"
+        },
+        {
+            "url": "https://img.magnific.com/free-psd/delicious-mango-studio_23-2151843107.jpg?semt=ais_hybrid&w=740&q=80",
+            "title": "delicious-mango-studio_23-2151843107.jpg (740\u00d7506)",
+            "visits": 5,
+            "last_visit": "2026-10-11 19:50:22"
+        },
+        {
+            "url": "http://127.0.0.1:5500/basicportfolio.html",
+            "title": "Document",
+            "visits": 5,
+            "last_visit": "2026-10-11 20:20:48"
+        },
+        {
+            "url": "https://gamma.app/",
+            "title": "Gamma",
+            "visits": 5,
+            "last_visit": "2026-11-26 13:43:02"
+        },
+        {
+            "url": "https://gamma.app/docs/7k5oihjlnfiry4a?agent=2026-10-13T16-43-01-689Z_14a74c5d-6543-4b52-9208-e45c48dcbfb8#card-vcylxdyrsua1qf2",
+            "title": "IoT Ethical Hacking Toolkit",
+            "visits": 5,
+            "last_visit": "2026-10-13 17:00:18"
+        },
+        {
+            "url": "https://gamma.app/docs/7k5oihjlnfiry4a?agent=2026-10-13T16-43-01-689Z_14a74c5d-6543-4b52-9208-e45c48dcbfb8#card-wgoi1bh5uup2wxn",
+            "title": "IoT Ethical Hacking Toolkit",
+            "visits": 5,
+            "last_visit": "2026-10-13 17:00:49"
+        },
+        {
+            "url": "https://new.codeshare.io/ghost",
+            "title": "Jun 11, 8:02 AM - Codeshare",
+            "visits": 5,
+            "last_visit": "2026-10-17 08:55:09"
+        },
+        {
+            "url": "https://instagram.com/lakksh.agarwal2227",
+            "title": "LaKKsh Agarwal (@lakksh.agarwal2227) \u2022 Instagram photos and videos",
+            "visits": 5,
+            "last_visit": "2026-10-14 12:45:17"
+        },
+        {
+            "url": "https://www.instagram.com/lakksh.agarwal2227",
+            "title": "LaKKsh Agarwal (@lakksh.agarwal2227) \u2022 Instagram photos and videos",
+            "visits": 5,
+            "last_visit": "2026-10-14 12:45:17"
+        },
+        {
+            "url": "https://chatgpt.com/",
+            "title": "ChatGPT: Chat, Work, Create & Code with AI",
+            "visits": 5,
+            "last_visit": "2026-10-16 12:22:25"
+        },
+        {
+            "url": "https://hatchable.com/console",
+            "title": "Hatchable Console",
+            "visits": 5,
+            "last_visit": "2026-10-16 20:02:59"
+        },
+        {
+            "url": "https://mega.nz/folder/4QA1GBaB#9kXm7kx6c20VHzuv2QSvKA/folder/VdpAVYoD",
+            "title": "MEGA",
+            "visits": 5,
+            "last_visit": "2026-10-18 18:18:41"
+        }
+    ],
+    "downloads": [
+        {
+            "path": "C:\\Users\\admin\\Downloads\\cyberghosthub--logo.png",
+            "url": "https://web.whatsapp.com/",
+            "size": 855672,
+            "time": "2026-12-03 05:26:48"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\12 - Appendix - Ethical Hacking - Part 02.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 287080639,
+            "time": "2026-12-02 15:02:00"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\12 - Appendix - Ethical Hacking - Part 01.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 276210653,
+            "time": "2026-12-02 15:01:45"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\12 - Appendix - Ethical Hacking - Part 03.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 217840109,
+            "time": "2026-12-02 15:00:26"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\13 - Where To Go From Here.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 10733551,
+            "time": "2026-12-02 14:50:58"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\11 - Anonymity and Privacy.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 117733216,
+            "time": "2026-12-02 14:48:24"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\10 - How We Are Tracked.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 83071386,
+            "time": "2026-12-02 14:47:46"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\09 - Cyber Security Strategies.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 137085162,
+            "time": "2026-12-02 14:47:43"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\08 - Network Security - Part 01.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 271299104,
+            "time": "2026-12-02 14:46:43"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\08 - Network Security - Part 02.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 246455145,
+            "time": "2026-12-02 14:46:38"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\08 - Network Security - Part 03.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 188361165,
+            "time": "2026-12-02 14:46:21"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\07 - End-Point Protection - Part 02.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 291579280,
+            "time": "2026-12-02 14:43:45"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\07 - End-Point Protection - Part 01.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 273941246,
+            "time": "2026-12-02 14:43:34"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\07 - End-Point Protection - Part 03.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 173782094,
+            "time": "2026-12-02 14:42:51"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\06 - Social Engineering Basics.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 106659169,
+            "time": "2026-12-02 14:40:53"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\05 - Security Bugs and Vulnerabilities - Part 02.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 134058235,
+            "time": "2026-12-02 14:40:13"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\05 - Security Bugs and Vulnerabilities - Part 01.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 192139479,
+            "time": "2026-12-02 14:39:35"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\04 - Understanding Hackers - The Biggest Threat.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 165024540,
+            "time": "2026-12-02 14:38:46"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\03 - Cyber Security Basic Theory and Goals.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 146784509,
+            "time": "2026-12-02 14:38:03"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\02 - Introduction To Cyber Security.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 124284326,
+            "time": "2026-12-02 14:37:27"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\01 - Introduction.zip",
+            "url": "https://web.telegram.org/a/#-1001755441913",
+            "size": 72641110,
+            "time": "2026-12-02 14:36:36"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Zoom_cm_fo42mnktZ9vvrZo4_mNTs0iySYCFYg1mOeSNCjyKkoS2p5CpvhJ2VN@cNjmRr9ioKBELytw_kd8d1c9b675604999_.exe",
+            "url": "https://us05web.zoom.us/j/89424627854?pwd=Qyxaweany7PLWnIDzgo0YJE5NbYFjh.1#success",
+            "size": 208840,
+            "time": "2026-12-01 17:22:24"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.56 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 113330,
+            "time": "2026-12-01 16:11:08"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.53 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 104310,
+            "time": "2026-12-01 16:11:05"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.52 PM (1).jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 175501,
+            "time": "2026-12-01 16:10:59"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.52 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 222573,
+            "time": "2026-12-01 16:10:55"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.51 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 252429,
+            "time": "2026-12-01 16:10:52"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 9.39.28 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 1196978,
+            "time": "2026-12-01 16:10:44"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\AnyDesk (1).exe",
+            "url": "https://anydesk.com/en/downloads/thank-you?dv=win_exe",
+            "size": 8554424,
+            "time": "2026-12-01 15:55:57"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\AnyDesk.exe",
+            "url": "https://anydesk.com/en/downloads/thank-you?dv=win_exe",
+            "size": 8554424,
+            "time": "2026-12-01 15:55:47"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Image 2026-12-01 at 1.47.28 PM.jpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 104596,
+            "time": "2026-12-01 08:25:42"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\phone broke.zip",
+            "url": "https://web.whatsapp.com/",
+            "size": 108122,
+            "time": "2026-12-01 06:55:03"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\android-studio-rabbit2-patch3-windows.exe",
+            "url": "https://developer.android.com/studio/install",
+            "size": 1531680208,
+            "time": "2026-11-30 16:47:38"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\android-studio-rabbit2-patch3-windows.exe",
+            "url": "https://developer.android.com/studio",
+            "size": 0,
+            "time": "2026-11-30 16:46:19"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Epic Pen Setup (1).exe",
+            "url": "https://epicpen.com/#download",
+            "size": 249216,
+            "time": "2026-11-29 10:26:04"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Advanced Penetration Testing for Highly-Secured Environments.pdf",
+            "url": "https://github.com/InspectorDidi/Hacking-Books/blob/master/Advanced%20Penetration%20Testing%20for%20Highly-Secured%20Environments.pdf",
+            "size": 16630561,
+            "time": "2026-11-29 07:16:01"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Web Security Testing Cookbook.pdf",
+            "url": "https://github.com/InspectorDidi/Hacking-Books/blob/master/Web%20Security%20Testing%20Cookbook.pdf",
+            "size": 7164462,
+            "time": "2026-11-29 07:14:15"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\BHPCode.zip",
+            "url": "https://nostarch.com/download/BHPCode.zip",
+            "size": 38987,
+            "time": "2026-11-29 07:12:17"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Excel_20261129_070954.xlsx",
+            "url": "https://librarysearch.abertay.ac.uk/discovery/fulldisplay?vid=44UAD_INST:44UAD_V1&tab=Everything&docid=alma991828846503201&lang=en&context=L",
+            "size": 7707,
+            "time": "2026-11-29 07:10:10"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\adafruit-circuitpython-bundle-9.x-mpy-20261126.zip",
+            "url": "https://circuitpython.org/libraries",
+            "size": 18799142,
+            "time": "2026-11-29 06:33:41"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\adafruit-circuitpython-waveshare_rp2040_one-en_GB-10.3.2.uf2",
+            "url": "https://circuitpython.org/board/waveshare_rp2040_one/",
+            "size": 1937920,
+            "time": "2026-11-29 06:30:36"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\NIC-code-for-MSME-classification-defination_2026-11-29_11_36_29.pdf",
+            "url": "https://www.udyamassist.gov.in/nic-code",
+            "size": 1371857,
+            "time": "2026-11-29 06:06:29"
+        },
+        {
+            "path": "C:\\Users\\admin\\Music\\notes\\unit-2_Types of Malwares.pptx.pdf - Lumin Lumin PDF Editor.html",
+            "url": "https://www.luminpdf.com/app/pdf/viewer/unit-2-types-of-malwares-pptx-6b083b54fb2b731ecc3d16e6?credentials-id=c0e38030-2afb-4d71-a277-0455529b7ef6&can-join-workspace=false&from=drive",
+            "size": 442,
+            "time": "2026-11-26 14:01:37"
+        },
+        {
+            "path": "C:\\Users\\admin\\Music\\notes\\unit-1_Introduction to Malware.pptx.pdf - Lumin Lumin PDF Editor.html",
+            "url": "https://www.luminpdf.com/app/pdf/viewer/unit-1-introduction-to-malware-pptx-6b083af3fb2b731ecc3d0f13?credentials-id=daf71c78-31a2-42ff-99e9-6888986071a5&authStatus=sign_up&can-join-workspace=false&from=drive",
+            "size": 442,
+            "time": "2026-11-26 13:59:31"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\utweb_installer.exe",
+            "url": "https://www.utorrent.com/web/downloads/complete/track/stable/os/win/",
+            "size": 1059600,
+            "time": "2026-11-25 15:16:05"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\cousin (1).mp3",
+            "url": "https://s150-hitm.freeconvert.com/task/6b02854446938454b8cbabc5/cousin.mp3",
+            "size": 2785875,
+            "time": "2026-11-22 06:02:01"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\mom and son (Final).mp3",
+            "url": "https://s143-isny.freeconvert.com/task/6b0284ea46938454b8cb88a6/mom%20and%20son%20(Final).mp3",
+            "size": 3127251,
+            "time": "2026-11-22 06:00:35"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\cousin.mp3",
+            "url": "https://s88-ious.freeconvert.com/task/6b0273239a88f6d2b71d00c2/cousin.mp3",
+            "size": 2785875,
+            "time": "2026-11-22 04:44:46"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\mom and son dance.mp3",
+            "url": "https://s35-hzfi.freeconvert.com/task/6b02690e88505155c5e52c1a/mom%20and%20son%20dance.mp3",
+            "size": 3134163,
+            "time": "2026-11-22 04:01:39"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-71424.mp4",
+            "url": "https://fastvideosave.net/",
+            "size": 11980746,
+            "time": "2026-11-22 03:50:21"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Audio 2026-10-26 at 12.41.21 PM.mpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 3932397,
+            "time": "2026-11-22 03:49:44"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Naach Meri Jaan _ Tubelight _ Salman Khan _ Sohail Khan _ Pritam _ Lyric Video 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vG2HUdCdJRLrdbOMmdX4MsSAiiU7x_q6kIV-5mig17pwygllqr4PLs17KPfmhfCzeN4tM0OLdygbfFGSPx_eDiZqFUky8tWAUvlF42blWKbogYJ5R5xKQXHEeW7RkJQO5KxnncgX75grji2P6ssi6STrEFx95Cwr_SvTI4l36Rbkz2i5SjC2PJX8lKpsUr820Pp-68KwOm3zeZhppH3mjvJEiAtQJFwD5ajhodnwZC5ol7gIs6EK2UWtbXAYJsq-DjE-ZIT9paljWJt5aFonuoZjzfLlMgA2xpzxh5_HYAjVgZKpnb6ISSwMvjuiwvBTZjci3UkqUsL6ZYlTD4jmpT38baFjaS5zCIQt3ArpSdDz5r6NWtgc07NKAI_YhOW9Xmb1UtR90BNnBM8IdzR3d2R25GLOcRUdoQ8MybNiQiZKQHtrs_ycoABLRZbUZT-ZIgBkeU0S2DxDfz0IJrOm1I92kBSYEnEe-dsjA_D9f-8MELySCuulpEFKTVTaScKvIcGYE_lfcnXcfkqO5Cx1R4Lmkw3fng0Sxp_LhmCiJfDJEDJgWp8yAbiXXYp1d2OK14o5LC2PoI9tnt7TvtMEb8z_3oTGlylpmasNbPQhWilng%3D%3D",
+            "size": 4683464,
+            "time": "2026-11-22 03:33:13"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\cousin final edited song.mp3",
+            "url": "https://s95-ious.freeconvert.com/task/6b00a24a99a9c14153c51017/cousin%20final%20edited%20song.mp3",
+            "size": 3064275,
+            "time": "2026-11-20 19:41:21"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Radhika-Ke-Daddy-SnapYT.App.mp4",
+            "url": "https://www.snapyt.app/video-preview/?preview_id=8b06702ac9b8a3d28203bce46cdca83c&q=https%3A%2F%2Fyoutu.be%2FaHWcooj5qIg%3Fsi%3Dxbr9Ruqs_x6JcQ1r",
+            "size": 5289309,
+            "time": "2026-11-20 19:33:23"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Weddings hit differently when friends bring performances like this \ud83d\ude02Shoot & Edited by- @reels.2.mp4",
+            "url": "https://media.fastdl.app/get?__sig=-BZA1aNQTdecHbRA03mXTA&__expires=1795204246&uri=https%3A%2F%2Fscontent-waw2-2.cdninstagram.com%2Fo1%2Fv%2Ft2%2Ff2%2Fm86%2FAQMa62iyRqnIsgHOWXg0LK7B13pVUXacxci6rnBLAehayy6nqYVYiYtfJ2m_BKfPr2vFbW_vbtBew3U-ubwRYr83pBbsC6ndxI7VrdI.mp4%3F_nc_cat%3D109%26_nc_sid%3D5e9851%26_nc_ht%3Dscontent-waw2-2.cdninstagram.com%26_nc_ohc%3DKl00c0dJ_hcQ7kNvwHsRq-F%26efg%3DeyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTMwNzU3OTY0NzYxOTE1MiwiYXNzZXRfYWdlX2RheXMiOjQ2NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjkxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%253D%26ccb%3D17-1%26vs%3Ddc8497158f26c22a%26_nc_vs%3DHBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMzQ3RUM3NUUwQTM0QzFFQzRFOUM0REU2MTg5Mzg4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmoMHLxpPP0gQVAigCQzMsF0BWzMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA%26_nc_gid%3DUxqVU0Lx7cvSVrf0_0IuXw%26_nc_ss%3D7b689%26_nc_map%3Durlgen_bucketless%26_nc_zt%3D28%26oh%3D00_AQTplUXbOdQtefN6mNErQxBic_okjJl7jRynL6xbkVFbug%26oe%3D6B027566%26dl%3D1&filename=Weddings%20hit%20differently%20when%20friends%20bring%20performances%20like%20this%20%F0%9F%98%82Shoot%20%26%20Edited%20by-%20%40reels.2.mp4&ua=-&referer=https%3A%2F%2Fwww.instagram.com%2F",
+            "size": 31282600,
+            "time": "2026-11-20 19:30:59"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\cousine 1 and 2.mp3",
+            "url": "https://s135-isny.freeconvert.com/task/6b009ee899a9c14153c3b868/cousine%201%20and%202.mp3",
+            "size": 2264019,
+            "time": "2026-11-20 19:26:49"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Ae-Halo-SnapYT.App (1).mp4",
+            "url": "https://www.snapyt.app/video-preview/?preview_id=cb423f43963bd3b762ce20835723b69f&q=https%3A%2F%2Fyoutube.com%2Fshorts%2FZ3KwnYQtZxY%3Fsi%3D9S92C1yBOwRoNOH_",
+            "size": 2307787,
+            "time": "2026-11-20 19:19:04"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Ae-Halo-SnapYT.App.mp4",
+            "url": "https://www.snapyt.app/video-preview/?preview_id=cb423f43963bd3b762ce20835723b69f&q=https%3A%2F%2Fyoutube.com%2Fshorts%2FZ3KwnYQtZxY%3Fsi%3D9S92C1yBOwRoNOH_",
+            "size": 2307787,
+            "time": "2026-11-20 19:16:40"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\\u091c\u092c-\u0939\u0930-\u0938\u0935\u093e\u0932-SnapYT.App.mp4",
+            "url": "https://www.snapyt.app/video-preview/?preview_id=ef3c969b094f3811e55d5975ddfc06ec&q=https%3A%2F%2Fyoutube.com%2Fshorts%2F7J-dPaiLh-o%3Fsi%3DYFvKN2lmIqvApGx6",
+            "size": 2259235,
+            "time": "2026-11-20 19:13:36"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com chup Ho ja 7\u0935\u0940 fail #jethalal #daya #shortsviral #trending #viral 128KBPS.mp4",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vG2HUdCdJRLrdbOMmdX4MsSAiiU7x_q6kIV-5mig17pwygllqr4PLs17KPfmhfCzeN4tM0OLdygbfFGSPx_eDiZqFUky8tWAUvlF42blWKbogYJ5R5xKQXHEeW7RkJQO5KxnncgX75grji2P6ssi6STTBiU7XzJ475S42J5c8dthYopylqtmcyEN2RTLLta3HWhJ7Q6r2I9n8fp4SaCnE7_B2FGL1SMAZjjunw6LkuzCeGatj5c0r9PycOi_DO7hgjx13UM57GfLA8L4fHSY7o2cP-RaWehRQNCNJBwGWBjg5ewaopTG1G1NZCeRPmgjAbDe2921vyPfjoxkRKwYMx2pNLYxcE96HVefuWk2plsrc0ccL0PzHCTPxgc2xaRpldWF0_wzJkWldYA90TK4mW0R7-i2dVim6UF5DZaLBQqbJk1mtfh-9a1fCGPOxturI7b6mYkU5Gcn00TpmOgOFYiAFNQfYLKyvoFCtssvnmYfGZ8oHS7Koy_I3XzT5KY3D1kDg25TFg7t5hTVHirtpQtYlY8q4OupPOfNjX3zFn7HelS1OkKzPRFHo7ah9wKZ7NzzMOALfQtJe93cNYMV8E4eNTrtR20UsmNGymq__SzGw%3D%3D",
+            "size": 90471,
+            "time": "2026-11-20 19:06:49"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Daya ben laughing\ud83d\ude02 #shorts #tmkoc 128KBPS.mp3",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vG2HUdCdJRLrdbOMmdX4MsSq45FyoNVQ7OVrCXxf303BDrc3WgtrcuH4nB17cUM4NbkLo4HlQRgl5ehNr8NryZPpR2zi3x7iv8p7iMI5ZIoqdhmBucbJJC17lf2nz4tBdM3t2_OonYOu8Fg0QDD_SJNpjmpV2_-oBvfdgsu_7uGAfZP8kEYBHefWVGJF_DIumXxNlVdPq9xlnrri7XRlJ6RheAZo-PsHGD1SYTibYevtzR9lKut4_eQGSKyGD0q40BXsnDe28LHUXpDkZhZV7NoCWCJ2ZeSA6MKtA2YSM14uYdgZXtetY38lieGQSEroTekZaKloApwHG0Vt9fjgsXPnPWUq-xeVMCk7Gmq_pTdvOGlK0TkFc9BMHnoMhG_WUlRzGQVmrrecAd_6YYN_MKK8_WSJwwCJDPzaLlIhquRWuYOE8fVZcqopvBnlWieF4ciwSe2902593UUdF05-yQoF_x58hSIT3MqBr3r6dG6W_JFQ2BFU7qJS9fwwXakplRTosD5moTur8F8BC4ulO7pIc8ymCGvAXWJDxUFF00Y3vgsxL0sboAQ7vzIvVzQYPkmy00ePWNNMKNk2ygSEz1D_VPYl78YlOWWnq7F1c78Yyc6PpYxGNNHR59gqRcR-6tgK0z8zJnqenBjd1NVSr83Bp1h1bI4nPaZUeSEONA-n-D4a0PUkgfFSgaggOgpmMNChev3l94_KelQPMDR9kxG",
+            "size": 221131,
+            "time": "2026-11-20 19:04:10"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com When Gujju Hears Garba! #tmkoc #comedy #funny #viral #garba #gujju #friends #jethalal #daya 128KBPS.mp3",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vG2HUdCdJRLrdbOMmdX4MsSAiiU7x_q6kIV-5mig17pwygllqr4PLs17KPfmhfCzeN4tM0OLdygbfFGSPx_eDiZqFUky8tWAUvlF42blWKbogYJ5R5xKQXHEeW7RkJQO5KxnncgX75grji2P6ssi6STDWaxtlRzmTEWFGvqBFfyBXg3uo0qHsB4C40AOx4uAufNgYiGzwVdHjIb_6R7PsLYhTyGvFEkP-usWq2JEQV6HAl2Or1S7ecA6DLxo0P-ixNEd-ChW7b4gEQwDsMdnzPu3OQAtf-MOABQMLHK0O62zif42Ng7vk-7mfEsNhvltILEu--Ev8L0VBCvkboNh-Fz_NsTbbbDIw2r6uYd4LkWDboA1c5FiRjfrysMcV2ixS8aTajNI8hINxZyW8F7jTlMMrsfrD_tkH0NCO355ng1jluKoBV8_QJJg_fG7BBAf8b28nrzmEqGXnBj9U7mMorfC1Z39GelLS6iznYMLcHqtyv86k5HLPRiEAQDGnK2K0THibLlREfmeDcq6O-Efgud8xOEMN29e-xOZqV2AUKSkfFPMzkJalD2PzBu5a1butN15YqfK0zmqF4bhF5qO8MhgKnUbr1Hus0IONNAH5UbvNmfm8Wuk0KwXZBj_esWTYI%3D",
+            "size": 399355,
+            "time": "2026-11-20 19:00:36"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Bade Miyan Chote Miyan - Title Track _ Bade To Bade Miyan Chote Miyan Subhanallah 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vG2HUdCdJRLrdbOMmdX4MsSAiiU7x_q6kIV-5mig17pwygllqr4PLs17KPfmhfCzeN4tM0OLdygbfFGSPx_eDiZqFUky8tWAUvlF42blWKbogYJ5R5xKQXHEeW7RkJQO5KxnncgX75grji2P6ssi6STcafbToOnkEo3kYGnc8I5KSeuzJ0iqRCUjauhKEsdIid32Z8Z_ZK0P71GGl7Ix1z778Fzjb10lwIHakTbrYwkkR8fcar7-tf0XEN5XTldWvoxjUERpoQ8I59MvrU_JbS_fsji9fQvhej96KLOHx_HG4AZYcbvwtgE1AOdNwxJpuA6U85iimCSuwcp8tDx_I_g2_Lcshi5G0RpELoRWUsAp4zY18Agv9dKEL7r6R5h6fd2n0uFm589Pch2L-pYG_JIw3pdbwo_wqd1VidhRaqHTmbaozWrj2SahSrPd7qthz33JeVOviVs_TO5F322-CDx6Tz74K0u2pNuznJN0o7IQRUoVhHetzvOqBsDWWgP1KYgZO1AaHHHx318wz52fqajGvmitweXp8vaOQY2X4muTjMcOIMigXFlPMfKDwGSiSbHtQ_mPcvF4xSaAP-C0w1FOFU4XlWN3lCXFOk3AunS8g%3D%3D",
+            "size": 5876575,
+            "time": "2026-11-20 18:50:06"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Weddings hit differently when friends bring performances like this \ud83d\ude02Shoot & Edited by- @reels.2.mp4",
+            "url": "https://en1.savefrom.net/25-instagram-reels-download-5Ie.html",
+            "size": 31282600,
+            "time": "2026-11-20 18:21:19"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-93585.mp4",
+            "url": "https://fastvideosave.net/",
+            "size": 16619234,
+            "time": "2026-11-20 18:20:01"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\OpenShot-v4.1.1-x86_64.exe",
+            "url": "https://www.openshot.org/download/",
+            "size": 248497059,
+            "time": "2026-11-20 18:19:02"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\3099.mp4",
+            "url": "https://cdn.desitales2.com/3000/3099/3099.mp4",
+            "size": 16028082,
+            "time": "2026-11-18 23:37:33"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\3782.mp4",
+            "url": "https://cdn.desitales2.com/3000/3782/3782.mp4",
+            "size": 58400662,
+            "time": "2026-11-18 23:35:33"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\3904.mp4",
+            "url": "https://cdn.desitales2.com/3000/3904/3904.mp4",
+            "size": 6182485,
+            "time": "2026-11-18 23:35:04"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\OllamaSetup.exe",
+            "url": "https://ollama.com/download",
+            "size": 1857663944,
+            "time": "2026-11-18 22:26:27"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\6336814003316792100.jpg",
+            "url": "https://web.telegram.org/a/#6644839874",
+            "size": 211761,
+            "time": "2026-11-18 21:33:16"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-9230.mp4",
+            "url": "https://fastvideosave.net/#google_vignette",
+            "size": 32045492,
+            "time": "2026-11-15 16:25:45"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-3992.mp4",
+            "url": "https://fastvideosave.net/#google_vignette",
+            "size": 16619234,
+            "time": "2026-11-15 15:39:46"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-19415.mp4",
+            "url": "https://fastvideosave.net/",
+            "size": 29713310,
+            "time": "2026-11-15 05:46:19"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\text_to_pdf_Imagetotext (1).pdf",
+            "url": "https://www.imagetotext.info/text-to-pdf",
+            "size": 69581,
+            "time": "2026-11-14 05:46:38"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\text_to_pdf_Imagetotext.pdf",
+            "url": "https://www.imagetotext.info/text-to-pdf",
+            "size": 69581,
+            "time": "2026-11-14 05:46:35"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\WhatsApp Audio 2026-11-12 at 2.09.04 PM.mpeg",
+            "url": "https://web.whatsapp.com/",
+            "size": 8533726,
+            "time": "2026-11-12 09:19:03"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Janu Meri Jaan _ Shaan (1980)_ Amitabh Bachchan,Parveen Babi _ Kishore Kumar _Mohd Rafi _ R D Burman 128KBPS.mp4",
+            "url": "https://api.vidssave.com/api/downloader-api/download/redirect?request=dbLEjiwqw0PHQorgrgRRmxj9aKjNI-28f1xeY7XT128L9Jhm_SdhyAwc-nJFiHn_KkqFiLdcW8JuBW_X-4lqB0KXUjJuH6bVRYjUxmao68tXUk043kyHONtlcTujupIkyRJ4gtV4mqYDBQNrjGfTD9aM4ZQmvF27PSqj7CSXR89IpXnqDmPwmIGipb1OhxKOiCpvcuye6RinxmcqBqZnFfrLjlVGjEwKV-VXkE-0esnPX8wJ4fP5EuMx-9qb-J0iLcYnn21H4KxbwybDLFEDlwQVS_R9KJgbdnSuj4Zn4D5NNQfIr3MR11YIzPh-sJgt9JmLl5zBGMSfLCtrEOx69Jkl6R6Q5Ns4-OLt8ZTygAKlK4RZR3FMEgVm6SpMIggUQCvn9bOsuoZFpKphzW0LWdQHe-kmvyECIT3xIyGsAHqcBRjGxcVKSrbMyeEDR8hkLRprFP8PKwnA4BCYERFKeXHZOD50jVtrV5VXRAUCBHQA5_AfddK7vx9-rU5K4s29kSXjGzOoGO-UQWhgMN2MY3qHm8sHPNF25paEldios5MQAw_9MlWZsE6-uiqMdtTUR6AlcqaC7Q09O8cOuHV45BiF4re7BkLVPBK_JCHjXVe5WF5SpSwMk7MD-SLHF-0rncyoJ3ZxPhoTodvrWlLqaV7Udn6atGfKKIwc6GOpkae_TOGaMobX0jIRJVQjykmZ",
+            "size": 5326277,
+            "time": "2026-11-12 09:14:20"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\dialogue.mp3",
+            "url": "https://s130-isny.freeconvert.com/task/6af58288f300e13b1e958ee8/dialogue.mp3",
+            "size": 1489125,
+            "time": "2026-11-12 09:10:52"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\Video-13968.mp4",
+            "url": "https://fastvideosave.net/#google_vignette",
+            "size": 32283209,
+            "time": "2026-11-12 09:05:05"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\02. The Various Data Science Disciplines.zip",
+            "url": "https://web.telegram.org/a/#-1001295137847",
+            "size": 310366194,
+            "time": "2026-11-01 13:58:56"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\01. Part 1 Introduction.zip",
+            "url": "https://web.telegram.org/a/#-1001295137847",
+            "size": 125406872,
+            "time": "2026-11-01 13:40:37"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\videoplayback (1).weba",
+            "url": "https://rr2---sn-ci5gup-5hqs.googlevideo.com/videoplayback?expire=1793556538&ei=2ivnavXSOdSF6LUPi8DiyA0&ip=2a02%3A3035%3Ab01%3A932d%3Ae4c3%3A5509%3A68cc%3A7f84&id=o-AHkFDzjyTyOBHtGx-VGVd-xopUhHREqf7rIk3RuTUPzm&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&rms=au%2Cau&bui=AZFAFb-t_Sycx-IRvXZSGe3LQQ1uyitnQ9mvMxdQ0HjxHUdowoAJwKokpc4Heq74vsha_MQRL2MabzGv&spc=mpRQ_7pv-W5bJoYWQTyLjNhXti7ia09boqjx0dJ1amRbv4T_N2XjPTZH&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=8oeOKD529e_ts4bhC4_UXogZ&rqh=1&gir=yes&clen=3879468&dur=219.421&lmt=1768117431625982&epbp=1&keepalive=yes&fexp=51565116%2C52184237%2C52271470&c=TVHTML5_SIMPLY&sefc=1&txp=4532534&n=JJjrTdjQV9UUSA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAOa-xrAhm9Fp0nu9RPA4ptiQzDeMB57D9gRXP6AOkXknAiAhjdrGYtYxpPo9-CWNstRDE0uMr4MUQ_Zzb9pRN4CaVg%3D%3D&pot=MowE8PReyqInhkfwtr8UQzhwQ3xydof29Fr5L96iF6Z0YJ-lKy_nHEktBqKedYmT5A4hSY3wU9AZQJfa3Vi3FcXBUI5AMhSp21mxL9IlKbdNohVMAezTbl7Dob6KUSZbkaEfZnybQrSUFZnk0A6RSBMjDQUYdNdPE2Q52wSiVz7o1StE8cuWReRAi-W0zKIOPK1J64y8-_Qqc-xoU9BtyT7Y9ofP1nUqxKVbtTB2QnqddfX6Vt9SgKgfoM9HjxHv-sb3eLYVdWts4yz27iEQS2ke5SCRGokSc2F-c31tKU_jtYdJXonh372nas9GxpEqZymwotVrqya94mz91RvZwzsjdLsNXw1_noTHShKuLYPyqXoI9os0pRs9Jfz1Vof_MxSGLv4uahsNX6weGK0xserR85GWmXCmJVKbi39nFl0phqXvp5wDbeZvZ7Xv5jSNm1V9DCwOYw_6rdIQQ955RpmMrBLiyYS2PMDUAdcKziAJKRQQKZLAFdqtUsc61mvLCKXs89sJ3IK9DaFNAlUUYu6hl19HAXOo8q5VoWNvr-tFia1nE5F6NXtD0GsUzYMxY12CzBfMbhE_XrApUlRpTk4yGXJb9RgvDAH91VYNZTM-34EohUvNRl7oGpmqwGqti37lVPW-HllgaKFSqY00pYvyOcBlqHeTlFUoph5RKWWjGf1xn_qryVW5JmG1Zbc=&title=Aage-Pichhe-Lyrical-SnapYT.App&range=0-3879467&cms_redirect=yes&cps=543&met=1793534962,&mh=0k&mip=110.226.115.18&mm=18&mn=sn-ci5gup-5hqs&ms=aub&mt=1793534452&mv=m&mvi=2&pl=24&lsparams=cps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRgIhAKANAEJrBV3kvq_6JIplBADJdXGCUTKt8LE5c-mGX9g_AiEAnuPeVkJCMA5iXvXRHVjozpZZWbRwqknb6OPac4xHUK4%3D",
+            "size": 3879468,
+            "time": "2026-11-01 12:09:31"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\videoplayback.weba",
+            "url": "https://rr2---sn-ci5gup-5hqs.googlevideo.com/videoplayback?expire=1793556538&ei=2ivnavXSOdSF6LUPi8DiyA0&ip=2a02%3A3035%3Ab01%3A932d%3Ae4c3%3A5509%3A68cc%3A7f84&id=o-AHkFDzjyTyOBHtGx-VGVd-xopUhHREqf7rIk3RuTUPzm&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&rms=au%2Cau&bui=AZFAFb-t_Sycx-IRvXZSGe3LQQ1uyitnQ9mvMxdQ0HjxHUdowoAJwKokpc4Heq74vsha_MQRL2MabzGv&spc=mpRQ_7pv-W5bJoYWQTyLjNhXti7ia09boqjx0dJ1amRbv4T_N2XjPTZH&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=8oeOKD529e_ts4bhC4_UXogZ&rqh=1&gir=yes&clen=3879468&dur=219.421&lmt=1768117431625982&epbp=1&keepalive=yes&fexp=51565116%2C52184237%2C52271470&c=TVHTML5_SIMPLY&sefc=1&txp=4532534&n=JJjrTdjQV9UUSA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAOa-xrAhm9Fp0nu9RPA4ptiQzDeMB57D9gRXP6AOkXknAiAhjdrGYtYxpPo9-CWNstRDE0uMr4MUQ_Zzb9pRN4CaVg%3D%3D&pot=MowE8PReyqInhkfwtr8UQzhwQ3xydof29Fr5L96iF6Z0YJ-lKy_nHEktBqKedYmT5A4hSY3wU9AZQJfa3Vi3FcXBUI5AMhSp21mxL9IlKbdNohVMAezTbl7Dob6KUSZbkaEfZnybQrSUFZnk0A6RSBMjDQUYdNdPE2Q52wSiVz7o1StE8cuWReRAi-W0zKIOPK1J64y8-_Qqc-xoU9BtyT7Y9ofP1nUqxKVbtTB2QnqddfX6Vt9SgKgfoM9HjxHv-sb3eLYVdWts4yz27iEQS2ke5SCRGokSc2F-c31tKU_jtYdJXonh372nas9GxpEqZymwotVrqya94mz91RvZwzsjdLsNXw1_noTHShKuLYPyqXoI9os0pRs9Jfz1Vof_MxSGLv4uahsNX6weGK0xserR85GWmXCmJVKbi39nFl0phqXvp5wDbeZvZ7Xv5jSNm1V9DCwOYw_6rdIQQ955RpmMrBLiyYS2PMDUAdcKziAJKRQQKZLAFdqtUsc61mvLCKXs89sJ3IK9DaFNAlUUYu6hl19HAXOo8q5VoWNvr-tFia1nE5F6NXtD0GsUzYMxY12CzBfMbhE_XrApUlRpTk4yGXJb9RgvDAH91VYNZTM-34EohUvNRl7oGpmqwGqti37lVPW-HllgaKFSqY00pYvyOcBlqHeTlFUoph5RKWWjGf1xn_qryVW5JmG1Zbc=&title=Aage-Pichhe-Lyrical-SnapYT.App&range=0-3879467&cms_redirect=yes&cps=543&met=1793534962,&mh=0k&mip=110.226.115.18&mm=18&mn=sn-ci5gup-5hqs&ms=aub&mt=1793534452&mv=m&mvi=2&pl=24&lsparams=cps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRgIhAKANAEJrBV3kvq_6JIplBADJdXGCUTKt8LE5c-mGX9g_AiEAnuPeVkJCMA5iXvXRHVjozpZZWbRwqknb6OPac4xHUK4%3D",
+            "size": 3879468,
+            "time": "2026-11-01 12:09:26"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\wired-lineal-453-piggy-bank-hover-pinch.gif",
+            "url": "https://lordicon.com/icons/all#i:wired-lineal-453-piggy-bank;q:money;f:1",
+            "size": 123583,
+            "time": "2026-11-01 11:54:08"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\wired-lineal-453-piggy-bank-hover-pinch.gif",
+            "url": "https://lordicon.com/icons/all#i:wired-lineal-453-piggy-bank;q:money;f:1",
+            "size": 125118,
+            "time": "2026-11-01 11:31:52"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\lnplusmusic-suspense-tension-suspenseful-tense-323181.mp3",
+            "url": "https://pixabay.com/music/search/risers/",
+            "size": 1884160,
+            "time": "2026-11-01 11:21:50"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vaitsez-car-car-music-574148.mp3",
+            "url": "https://pixabay.com/music/search/car/",
+            "size": 5746944,
+            "time": "2026-11-01 11:20:03"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\88481-606110665_medium.mp4",
+            "url": "https://pixabay.com/videos/search/car/",
+            "size": 2353044,
+            "time": "2026-11-01 11:18:11"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\184734-873923034_medium.mp4",
+            "url": "https://pixabay.com/videos/search/car/",
+            "size": 17190805,
+            "time": "2026-11-01 11:16:57"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Main Se Mina Se Na Sakhi Se - Khudgarz(1987) HD 128KBPS.mp4",
+            "url": "https://api.vidssave.com/api/contentsite_api/media/download_redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vE3F39EYrjz-1ywW_pntOEizhXutyw4mD8N4-imgwWiWelYtxyViaaQOWHldkLnEe2uKoG6E99eBRlltaaNhY-6Q3oDw3BFNGxx2HJM8qM4p4kBnt0DPmOvTQ8rILvr-9CQPsAQLZXbC98ric0w6QJF5WMiEJzMA8wGfTllm0eQTqEGuOvBKj-Qign0aV2xvmIH2iHP_VTUlrPjq316ciVzOvBzmLn0evhQq9QtObd3-B2bb3kCAwVa7_SjBhIkAiCGyaB-OPFyZgHhLgWSWX9dFaJkE8oK9rzE_8YIn9DWxyrrJdDPKh6XkOsO__6L5wXhQEhzesz7rENbrI5-i0D3WidgUdDK2qJorEX_tB8e7xNy78E6eY2J8ab8KpRSlXivDK_tVTo0FwBP61ge8B-TFmh2tpnOItlT488GCnVCC1i8Y5fWYOMnHIsUnY1LSEsvgJoRJ0Zxd9s7BDarbODlUOAz1JoK5Bte-aUkikED7v734cFuqCftaAGgCwNb_8UK-AiErYtLfEzhAvKEPt-7ju3z3E3dnf48kkRJUuoSdA%3D%3D",
+            "size": 6189990,
+            "time": "2026-11-01 10:50:05"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Mere Samne Wali Khidki Mein - Padosan - Saira Banu, Sunil Dutt & Kishore Kumar - Old Hindi Songs 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/contentsite_api/media/download_redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vE3F39EYrjz-1ywW_pntOEizhXutyw4mD8N4-imgwWiWelYtxyViaaQOWHldkLnEe2uKoG6E99eBRlltaaNhY-6Q3oDw3BFNGxx2HJM8qM4p4kBnt0DPmOvTQ8rILvr-9A88_Kzlgf-ibkZ__ybxgd4E9oN2bi5ZdNRjc6dv_iwQzu-yGP0ELRSBZIq_zrBclu2-Fm0z8sUqB5S0XZYgB_ijMF5IpU1eKjZuxqdW7artimIv7evc0ftUJmeHvNfiABhaami_BZCGknxEvFjCz3DTCS8yXJDrL3hWSDgHS4K7GPX19_b5KitCk609WT_94CdeFhaysVa-lUhXzYqfgmTv6VMvRLPcV3vK5rgGhZn-Xzm6YscefiziWNaxbGxqy4HmyYoxKyjMDnUTP6sbuxbKof9mVruoPh6DcyaJ99uPOnakds48juyVhiSkWrfGMAy5_irgGf4SoUhSyoeHdLaxE-kckt_upSZOka8VBAI5Qkh6r9bJxJKvP52DMSb7FbMweT7BJLh8OOWDppu4U_t4sOp0bECinfbFtdRY2efc_UzkmpOdm8QNKsQzc9wAj2nW-OvFoon7o3tuE729VHBfxmv1oBWg6P6nK716Mkeuw%3D%3D",
+            "size": 2786567,
+            "time": "2026-11-01 10:45:32"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Saajanji Ghar Aaye Full Video - Kuch Kuch Hota Hai_Shah Rukh Khan,Kajol_Alka Yagnik 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/contentsite_api/media/download_redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vE3F39EYrjz-1ywW_pntOEizhXutyw4mD8N4-imgwWiWelYtxyViaaQOWHldkLnEe2uKoG6E99eBRlltaaNhY-6Q3oDw3BFNGxx2HJM8qM4p4kBnt0DPmOvTQ8rILvr-9DWWOHAVFXYSGc2r8Vv02gsr-PWeGmSkFrJ-lLg-K9-Jz7AEoQqc4sVG-i_2MJLxNvQHH0qBtIA8qiqVQI3M9RoQSvweSjJmUF28GE4Z8kC0FYncemaWMyaDQvcx0A-dJDxMjzbEPy588Wgop5kA7x8F_rcLHzLtN4WeR8QYyr757Dz5GV_nVnDuTzirYuLCIll8n5p_QHEa0gEoAFBQxkPk-ydsykrXsCytHbNIKZuvYcgR36tOdQ00XF0eIP_C2J3tsuIWw6cRMENkMykhjNVUVe-xw45_Bc9GWs7BRNcp0dLzLiKK320Pl8Bul4m5ev8kErHnAupPAgdFAbFrdRIYNHYIauUkGgxMO7jwuiL34z4IKjqiykTihUDWY15u7bguQS-161zsMfjut2iyuL8IXQ6y78oDMIS6P1OzRgSzc8oVr0iDu3mV44MOXxlcGORm8nRm2DWYzXSHnPs08On",
+            "size": 6723291,
+            "time": "2026-11-01 10:43:45"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Udein Jab Jab Zulfen Teri _ Naya Daur _ Mohammed Rafi _ Dilip Kumar _ Vyjayantimala 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/contentsite_api/media/download_redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vE3F39EYrjz-1ywW_pntOEizhXutyw4mD8N4-imgwWiWelYtxyViaaQOWHldkLnEe2uKoG6E99eBRlltaaNhY-6Q3oDw3BFNGxx2HJM8qM4p4kBnt0DPmOvTQ8rILvr-9Dg_pvcfNqU6z4CGpmoH9FggrAGafdGfYc1lQ984An7vygmjNV3GA2lpRhE52wcwLQDQVDTDzmROPKUcngiVjjO2ei6YmECsfCuf7gfssAKeqtFfruutR3OWKfd6JSTUfodiEA-eyyhUjlInzRbqkXcJORoG8-lh7CuMfwyOhUVG8RlLl7XxOxmqYUXpe5q3bHXh_knAGlaUU7PreJN-drWzKt82l5Yum0779l19vgJzhFz4XiJfELNswtlT76SKw2wtpUgJj3c-WUE7AqE8IBg9--Rjgnc9HepXpCcpSfbr5nPG7pvi17btsYpLNd_hXGfpzYSbbdOfOVqbIWMJmHwZU2UD99jh9NisMtHxaQDGBoORW1nnsqNFINmRVgSsIUuHfN2qzHvLN4wPBkLEFVP5KlsNnq6Klvea8-fKjrU2aVCIGrJtcii8O3NJjHXFCooG-vf8M1BviIlwWAG2Y5-",
+            "size": 4522735,
+            "time": "2026-11-01 10:41:35"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\vidssave.com Jhoot Bole Kauva Kate 4K Song _ Lata Mangeshkar, Shailendra Singh _ Bobby _ Rishi Kapoor, Dimple K 128kbps.mp4",
+            "url": "https://api.vidssave.com/api/contentsite_api/media/download_redirect?request=dbLEjiwqw0PHQorgrgRRm7K19wXSv7P0OX7T6AUm9vE3F39EYrjz-1ywW_pntOEizhXutyw4mD8N4-imgwWiWelYtxyViaaQOWHldkLnEe2uKoG6E99eBRlltaaNhY-6Q3oDw3BFNGxx2HJM8qM4p4kBnt0DPmOvTQ8rILvr-9C7MJVQUB4TiKdD_vhBeMDdJVhRVtgMej0n7YygQkWI0Ty3NJhWQMYboeZC2Tat-gptUnoVYQ531YZ50_N3QXigKP51mo2oyVhgZ01giL8zsBtEkBbw9KGW89kYrBE1vrtm0eLdxAFcznRuSMVJp3BFz0YotSsqzYkcLiPowF8ZIqcKt_Ng5eK1B8n1V0jSqJHv8USYkq1MVpkGVt91_RxUBu9n_MmSaAfBw23V1502kDYVWkSeUbOyvX85sVZDk_Zduf--ZRTBMP1aAbnEripnKfA1I2lN4OdGyii5ES2iRhH2OGAlT8tKS2ut9SZpyrJk-CKT9QksBbcsh8IlLDFiBHv8gOQq0I63CmDEiaoX7evGR5AUGfxF0NFrU14E1EZw-LXd8P1nBo1g9rwxSzOvY3XPBHK-vXNqrf72TfVodJiKFoPnHj4gWoliIqmP5ghqsFoYnYksIXozPClr7PdpdLmEfKf_HvnGOwTCDMg5-Q%3D%3D",
+            "size": 4111951,
+            "time": "2026-11-01 10:39:56"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\DaVinci_Resolve_21.1.2_Windows (1).zip",
+            "url": "https://www.blackmagicdesign.com/in/products/davinciresolve",
+            "size": 3738875941,
+            "time": "2026-10-31 22:44:11"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\DaVinci_Resolve_21.1.2_Windows.zip",
+            "url": "https://www.blackmagicdesign.com/in/products/davinciresolve",
+            "size": 3738875941,
+            "time": "2026-10-31 22:44:07"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\DaVinciResolve_21.1.1.exe",
+            "url": "https://streamly.surf/c/2ebmf2MxAg6s?ref=davinciresolveclub.com",
+            "size": 156168,
+            "time": "2026-10-31 22:34:39"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\video6190233975999438376 (2).mp4",
+            "url": "https://web.telegram.org/a/#6644839874",
+            "size": 7569618,
+            "time": "2026-10-29 10:45:19"
+        },
+        {
+            "path": "C:\\Users\\admin\\Downloads\\pikacyber-101-syllabus.pdf",
+            "url": "https://www.aidocmaker.com/chat?name=58f4e304a43447559f8436c64031c88e",
+            "size": 89746,
+            "time": "2026-10-29 09:18:09"
+        }
+    ],
+    "logins": [
+        {
+            "url": "https://chat.deepseek.com/",
+            "username": "(Encrypted/Hidden)"
+        },
+        {
+            "url": "https://www.okcupid.com/",
+            "username": "(Encrypted/Hidden)"
+        }
+    ],
+    "autofill": [
+        {
+            "field": "email",
+            "value": "laksh.d.agarwal@gmail.com",
+            "count": 4
+        },
+        {
+            "field": "realName",
+            "value": "pika",
+            "count": 1
+        },
+        {
+            "field": "city",
+            "value": "ahmedabad",
+            "count": 2
+        },
+        {
+            "field": "phone-number",
+            "value": "9909470753",
+            "count": 1
+        },
+        {
+            "field": "realname",
+            "value": "Laksh Agarwal",
+            "count": 1
+        },
+        {
+            "field": "firstName",
+            "value": "Laksh ",
+            "count": 1
+        },
+        {
+            "field": "lastName",
+            "value": "Agarwal",
+            "count": 1
+        },
+        {
+            "field": "identifier",
+            "value": "laksh.d.agarwal@gmail.com",
+            "count": 4
+        },
+        {
+            "field": "phoneNumberId",
+            "value": "+91 9909470753",
+            "count": 2
+        },
+        {
+            "field": "username",
+            "value": "laksh.d.agarwal@gmail.com",
+            "count": 2
+        },
+        {
+            "field": "email",
+            "value": "pika.hac2227@gmail.com",
+            "count": 1
+        },
+        {
+            "field": "q",
+            "value": "musk",
+            "count": 1
+        },
+        {
+            "field": "q",
+            "value": "<script>alert(1)</script>",
+            "count": 1
+        },
+        {
+            "field": "contact[name]",
+            "value": "pikachu",
+            "count": 2
+        },
+        {
+            "field": "contact[email]",
+            "value": "xamad78771@18lover.com",
+            "count": 2
+        },
+        {
+            "field": "q",
+            "value": "dhoti",
+            "count": 1
+        },
+        {
+            "field": "q",
+            "value": "alert",
+            "count": 1
+        },
+        {
+            "field": "pcSearchText",
+            "value": "<script>alert(1)</script>",
+            "count": 1
+        },
+        {
+            "field": "year",
+            "value": "2007",
+            "count": 1
+        },
+        {
+            "field": "c18",
+            "value": "pika.hac",
+            "count": 1
+        },
+        {
+            "field": "username",
+            "value": "laksh2227",
+            "count": 1
+        },
+        {
+            "field": "code.0.code",
+            "value": "L",
+            "count": 1
+        },
+        {
+            "field": "code.1.code",
+            "value": "3",
+            "count": 1
+        },
+        {
+            "field": "code.2.code",
+            "value": "C",
+            "count": 1
+        },
+        {
+            "field": "code.3.code",
+            "value": "R",
+            "count": 1
+        },
+        {
+            "field": "code.4.code",
+            "value": "2",
+            "count": 1
+        },
+        {
+            "field": "code.5.code",
+            "value": "Y",
+            "count": 1
+        },
+        {
+            "field": "usernameInput",
+            "value": "pikachu2227",
+            "count": 1
+        },
+        {
+            "field": "firstName",
+            "value": "pika",
+            "count": 1
+        },
+        {
+            "field": "lastName",
+            "value": "hac",
+            "count": 1
+        },
+        {
+            "field": "identifier",
+            "value": "data.save.2227@gmail.com",
+            "count": 2
+        },
+        {
+            "field": "keyName",
+            "value": "Video analyzer",
+            "count": 1
+        },
+        {
+            "field": "data_mobile",
+            "value": "9909470753",
+            "count": 1
+        },
+        {
+            "field": "data_whatsapp",
+            "value": "9909470753",
+            "count": 1
+        },
+        {
+            "field": "url",
+            "value": "https://www.instagram.com/reel/Delp5Evz7pc/?dlrf=MTN3cWJxMW4xYWZhZg==",
+            "count": 1
+        },
+        {
+            "field": "repository-name-input",
+            "value": "recon-spider",
+            "count": 1
+        },
+        {
+            "field": "Description",
+            "value": "Unleash the spiders. \ud83d\udd78\ufe0f An all-in-one async OSINT crawler and dashboard. Automatically scrapes secrets, APIs, emails, and subdomains, while hoarding images and PDFs. Zero config, maximum intel.",
+            "count": 1
+        },
+        {
+            "field": "email",
+            "value": "data.save.2227@gmail.com",
+            "count": 1
+        },
+        {
+            "field": "uid_45",
+            "value": "discord server",
+            "count": 1
+        },
+        {
+            "field": "repository-name-input",
+            "value": "Discord/download",
+            "count": 1
+        },
+        {
+            "field": "email",
+            "value": "7984418980",
+            "count": 1
+        },
+        {
+            "field": "_r_80_",
+            "value": "jethvagaurav66@gmail.com",
+            "count": 1
+        },
+        {
+            "field": "company",
+            "value": "cyberghosthub",
+            "count": 1
+        },
+        {
+            "field": "phone",
+            "value": "9909470753",
+            "count": 1
+        },
+        {
+            "field": "street",
+            "value": "godrej garden city ",
+            "count": 1
+        },
+        {
+            "field": "zip",
+            "value": "382481",
+            "count": 1
+        },
+        {
+            "field": "sf_url",
+            "value": "https://youtu.be/zw9kJ0Xsgsk?si=zAvFLbAgzwjPkGlD",
+            "count": 2
+        },
+        {
+            "field": "pw_auth-v2-input_mobile_number",
+            "value": "9909470753",
+            "count": 1
+        },
+        {
+            "field": "q",
+            "value": "apple.com",
+            "count": 2
+        },
+        {
+            "field": "q",
+            "value": "google.com",
+            "count": 1
+        },
+        {
+            "field": "zippy-header-search",
+            "value": "pokemon ",
+            "count": 1
+        },
+        {
+            "field": "sf_url",
+            "value": "https://www.instagram.com/reel/DNKkqonMhFs/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==",
+            "count": 1
+        },
+        {
+            "field": "_r_8h_",
+            "value": "location-",
+            "count": 1
+        },
+        {
+            "field": "_r_b0_",
+            "value": "location",
+            "count": 1
+        },
+        {
+            "field": "_r_b8_",
+            "value": "#location",
+            "count": 1
+        },
+        {
+            "field": "channel-name",
+            "value": "notification",
+            "count": 2
+        },
+        {
+            "field": "_r_10n_",
+            "value": "Off",
+            "count": 1
+        },
+        {
+            "field": "_r_11f_",
+            "value": "3 Days",
+            "count": 1
+        },
+        {
+            "field": "uid_750",
+            "value": "location",
+            "count": 1
+        },
+        {
+            "field": "channel-name",
+            "value": "screenshot",
+            "count": 1
+        },
+        {
+            "field": "_r_m8_",
+            "value": "Off",
+            "count": 1
+        },
+        {
+            "field": "_r_n0_",
+            "value": "3 Days",
+            "count": 1
+        },
+        {
+            "field": "_r_od_",
+            "value": "Off",
+            "count": 1
+        },
+        {
+            "field": "_r_p5_",
+            "value": "3 Days",
+            "count": 1
+        },
+        {
+            "field": "_r_pc_",
+            "value": "notification",
+            "count": 1
+        },
+        {
+            "field": "_r_pk_",
+            "value": "#notification",
+            "count": 1
+        },
+        {
+            "field": "uid_1145",
+            "value": "contact ",
+            "count": 1
+        },
+        {
+            "field": "uid_394",
+            "value": "notification ",
+            "count": 1
+        }
+    ],
+    "extensions": [
+        {
+            "name": "Gemini in Chrome",
+            "id": "admccjkmockfdfl...",
+            "version": "1.2",
+            "status": "Disabled"
+        },
+        {
+            "name": "Google Network Speech",
+            "id": "fignfifoniblkon...",
+            "version": "1.0",
+            "status": "Disabled"
+        },
+        {
+            "name": "FoxyProxy",
+            "id": "gcknhkkoolaabfm...",
+            "version": "9.7",
+            "status": "Disabled"
+        },
+        {
+            "name": "Google Docs Offline",
+            "id": "ghbmnnjooekpmoe...",
+            "version": "1.112.1",
+            "status": "Disabled"
+        },
+        {
+            "name": "Cookie-Editor",
+            "id": "hlkenndednhfkek...",
+            "version": "1.13.0",
+            "status": "Disabled"
+        },
+        {
+            "name": "Free VPN for Chrome - VPN Proxy VeePN",
+            "id": "majdfhpaihoncoa...",
+            "version": "6.0.1",
+            "status": "Disabled"
+        },
+        {
+            "name": "Chrome PDF Viewer",
+            "id": "mhjfbmdgcfjbbpa...",
+            "version": "1",
+            "status": "Disabled"
+        },
+        {
+            "name": "Google Hangouts",
+            "id": "nkeimhogjdpnpcc...",
+            "version": "1.4.5",
+            "status": "Disabled"
+        },
+        {
+            "name": "Chrome Web Store Payments",
+            "id": "nmmhkkegccagdld...",
+            "version": "1.0.0.6",
+            "status": "Disabled"
+        },
+        {
+            "name": "Browsec VPN - Free VPN for Chrome",
+            "id": "omghfjlpggmjjaa...",
+            "version": "4.1.2",
+            "status": "Disabled"
+        }
+    ]
+}

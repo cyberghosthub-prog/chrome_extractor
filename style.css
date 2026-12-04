@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { display: flex; height: 100vh; background-color: #0f172a; color: #e2e8f0; overflow: hidden; }
+.sidebar { width: 260px; background-color: #1e293b; border-right: 1px solid #334155; display: flex; flex-direction: column; padding: 20px 10px; }
+.logo { font-size: 22px; font-weight: bold; color: #60a5fa; text-align: center; margin-bottom: 30px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.nav-btn { background: none; border: none; color: #94a3b8; padding: 14px 20px; text-align: left; font-size: 15px; border-radius: 8px; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 12px; margin-bottom: 5px; }
+.nav-btn:hover { background-color: #334155; color: #f8fafc; }
+.nav-btn.active { background-color: #3b82f6; color: white; font-weight: 600; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3); }
+.main-content { flex: 1; display: flex; flex-direction: column; }
+header { padding: 20px 30px; background-color: #1e293b; border-bottom: 1px solid #334155; display: flex; justify-content: space-between; align-items: center; }
+header h2 { color: #f8fafc; font-weight: 600; font-size: 20px; }
+.status { font-size: 14px; color: #94a3b8; display: flex; align-items: center; gap: 8px; }
+.table-container { padding: 30px; flex: 1; overflow-y: auto; }
+table { width: 100%; border-collapse: collapse; background-color: #1e293b; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+th { background-color: #334155; color: #cbd5e1; padding: 15px; text-align: left; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+td { padding: 14px 15px; border-bottom: 1px solid #334155; color: #e2e8f0; font-size: 14px; word-break: break-all; }
+tr:last-child td { border-bottom: none; }
+tr:hover { background-color: #26334d; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }

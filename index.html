@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Data Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo"><i class="fa-brands fa-chrome"></i> Chrome Data</div>
+        <button class="nav-btn active" onclick="loadData('top_sites', this)"><i class="fa-solid fa-star"></i> Most Visited</button>
+        <button class="nav-btn" onclick="loadData('history', this)"><i class="fa-solid fa-clock-rotate-left"></i> History</button>
+        <button class="nav-btn" onclick="loadData('downloads', this)"><i class="fa-solid fa-download"></i> Downloads</button>
+        <button class="nav-btn" onclick="loadData('cookies', this)"><i class="fa-solid fa-cookie-bite"></i> Cookies</button>
+        <button class="nav-btn" onclick="loadData('logins', this)"><i class="fa-solid fa-key"></i> Saved Logins</button>
+        <button class="nav-btn" onclick="loadData('autofill', this)"><i class="fa-solid fa-pen-to-square"></i> Autofill</button>
+        <button class="nav-btn" onclick="loadData('extensions', this)"><i class="fa-solid fa-puzzle-piece"></i> Extensions</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2 id="page-title">Most Visited Sites</h2>
+            <div class="status"><i class="fa-solid fa-circle" style="color:#10b981"></i> Local Data Loaded</div>
+        </header>
+        <div class="table-container">
+            <table>
+                <thead id="table-head"></thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
